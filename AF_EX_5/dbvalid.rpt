@@ -1,0 +1,540 @@
+################################################################################
+###
+### Database validation report
+### Project: C:\PTW32\projects\SKM_Class_102_Projects\AF_EX_6
+### Report for scenario 'Base Project' created: Fri Dec 02 08:12:43 2016
+###
+################################################################################
+
+
+-- Component(20A (TYP)     ) Id: 522   Type: PROTECTION               ------
+  ODPhyConnect1            connects to (LP-A BUS      )
+  ODPhyConnect2            connects to (--------------)
+  ODProtectedDevice2       connects to (--------------)
+
+-- Component(250A (TYP)    ) Id: 521   Type: PROTECTION               ------
+  ODPhyConnect1            connects to (LPA FDR       )
+  ODPhyConnect2            connects to (LP-A BUS      )
+
+-- Component(50A (TYP)     ) Id: 520   Type: PROTECTION               ------
+  ODPhyConnect1            connects to (PP-A BUS      )
+  ODPhyConnect2            connects to (--------------)
+  ODProtectedDevice2       connects to (--------------)
+
+-- Component(400A (TYP)    ) Id: 519   Type: PROTECTION               ------
+  ODPhyConnect1            connects to (PP-A FDR      )
+  ODPhyConnect2            connects to (PP-A BUS      )
+
+-- Component(CR HVAC BUS   ) Id: 231   Type: BUS                      ------
+ ODSetElecConnect1[1  ]   connects to (CR HVAC       )
+ ODSetElecConnect1[0  ]   connects to (CR HVAC FDR   )
+ ODSetPhyConnect1[1  ]    connects to (CR HVAC       )
+ ODSetPhyConnect1[0  ]    connects to (CR HVAC FDR   )
+ ODSetBusLoad[0  ]        connects to (CR HVAC       )
+
+-- Component(TX-B SEC      ) Id: 228   Type: BUS                      ------
+ ODSetElecConnect1[1  ]   connects to (LP-B FDR      )
+ ODSetElecConnect1[0  ]   connects to (TX-B          )
+ ODSetPhyConnect1[1  ]    connects to (LP-B FDR      )
+ ODSetPhyConnect1[0  ]    connects to (TX-B          )
+
+-- Component(TX-A SEC      ) Id: 227   Type: BUS                      ------
+ ODSetElecConnect1[1  ]   connects to (LPA FDR       )
+ ODSetElecConnect1[0  ]   connects to (TX-A          )
+ ODSetPhyConnect1[1  ]    connects to (LPA FDR       )
+ ODSetPhyConnect1[0  ]    connects to (TX-A          )
+
+-- Component(PP-B BUS      ) Id: 226   Type: BUS                      ------
+ ODSetElecConnect1[1  ]   connects to (PP-B          )
+ ODSetElecConnect1[0  ]   connects to (PP-B FDR      )
+ ODSetPhyConnect1[1  ]    connects to (PP-B          )
+ ODSetPhyConnect1[0  ]    connects to (PP-B FDR      )
+ ODSetBusSchedule[0  ]    connects to (PP-B          )
+
+-- Component(PP-A BUS      ) Id: 225   Type: BUS                      ------
+ ODSetElecConnect1[1  ]   connects to (PP-A FDR      )
+ ODSetElecConnect1[0  ]   connects to (PP-A          )
+ ODSetPhyConnect1[2  ]    connects to (50A (TYP)     )
+ ODSetPhyConnect1[1  ]    connects to (400A (TYP)    )
+ ODSetPhyConnect1[0  ]    connects to (PP-A          )
+ ODSetBusSchedule[0  ]    connects to (PP-A          )
+
+-- Component(CP-B BUS      ) Id: 224   Type: BUS                      ------
+ ODSetElecConnect1[1  ]   connects to (CP-B          )
+ ODSetElecConnect1[0  ]   connects to (CP-B FDR      )
+ ODSetPhyConnect1[1  ]    connects to (CP-B          )
+ ODSetPhyConnect1[0  ]    connects to (CP-B FDR      )
+ ODSetBusSchedule[0  ]    connects to (CP-B          )
+
+-- Component(CP-A BUS      ) Id: 223   Type: BUS                      ------
+ ODSetElecConnect1[1  ]   connects to (CP-A          )
+ ODSetElecConnect1[0  ]   connects to (CP-A FDR      )
+ ODSetPhyConnect1[1  ]    connects to (CP-A          )
+ ODSetPhyConnect1[0  ]    connects to (CP-A FDR      )
+ ODSetBusSchedule[0  ]    connects to (CP-A          )
+
+-- Component(LP-B BUS      ) Id: 222   Type: BUS                      ------
+ ODSetElecConnect1[1  ]   connects to (LP-B          )
+ ODSetElecConnect1[0  ]   connects to (LP-B FDR      )
+ ODSetPhyConnect1[1  ]    connects to (LP-B          )
+ ODSetPhyConnect1[0  ]    connects to (LP-B FDR      )
+ ODSetBusSchedule[0  ]    connects to (LP-B          )
+
+-- Component(LP-A BUS      ) Id: 221   Type: BUS                      ------
+ ODSetElecConnect1[1  ]   connects to (LPA FDR       )
+ ODSetElecConnect1[0  ]   connects to (LP-A          )
+ ODSetPhyConnect1[2  ]    connects to (20A (TYP)     )
+ ODSetPhyConnect1[1  ]    connects to (250A (TYP)    )
+ ODSetPhyConnect1[0  ]    connects to (LP-A          )
+ ODSetBusSchedule[0  ]    connects to (LP-A          )
+
+-- Component(CP-B          ) Id: 218   Type: SCHEDULE                 ------
+ODPhyConnect1            connects to (CP-B BUS      )
+ODBus1                   connects to (CP-B BUS      )
+
+-- Component(CP-A          ) Id: 216   Type: SCHEDULE                 ------
+ODPhyConnect1            connects to (CP-A BUS      )
+ODBus1                   connects to (CP-A BUS      )
+
+-- Component(LP-B          ) Id: 214   Type: SCHEDULE                 ------
+ODPhyConnect1            connects to (LP-B BUS      )
+ODBus1                   connects to (LP-B BUS      )
+
+-- Component(LP-A          ) Id: 212   Type: SCHEDULE                 ------
+ODPhyConnect1            connects to (LP-A BUS      )
+ODBus1                   connects to (LP-A BUS      )
+
+-- Component(PP-B          ) Id: 210   Type: SCHEDULE                 ------
+ODPhyConnect1            connects to (PP-B BUS      )
+ODBus1                   connects to (PP-B BUS      )
+
+-- Component(PP-A          ) Id: 208   Type: SCHEDULE                 ------
+ODPhyConnect1            connects to (PP-A BUS      )
+ODBus1                   connects to (PP-A BUS      )
+
+-- Component(MCC MCB       ) Id: 207   Type: PROTECTION               ------
+  ODPhyConnect1            connects to (MCC FDR       )
+ODPhyConnect2            connects to (MCC           )
+
+-- Component(ATS N-BUS     ) Id: 206   Type: BUS                      ------
+ ODSetElecConnect1[1  ]   connects to (ATS           )
+ ODSetElecConnect1[0  ]   connects to (ATS NDFR      )
+ ODSetPhyConnect1[1  ]    connects to (ATS           )
+ ODSetPhyConnect1[0  ]    connects to (ATS NDFR      )
+
+-- Component(BOP LOAD      ) Id: 204   Type: LOAD                     ------
+ODPhyConnect1            connects to (SWBD          )
+ODBus1                   connects to (SWBD          )
+ODSchedule               connects to (--------------)
+
+-- Component(MCC OL-3      ) Id: 184   Type: PROTECTION               ------
+  ODPhyConnect1            connects to (MCC MCP-3     )
+ODPhyConnect2            connects to (PM-3 FDR      )
+
+-- Component(MCC OL-2      ) Id: 183   Type: PROTECTION               ------
+  ODPhyConnect1            connects to (MCC MCP-2     )
+ODPhyConnect2            connects to (PM-2 FDR      )
+
+-- Component(MCC OL-1      ) Id: 182   Type: PROTECTION               ------
+  ODPhyConnect1            connects to (MCC MCP-1     )
+ODPhyConnect2            connects to (PM-1 FDR      )
+
+-- Component(SWBD EBUS     ) Id: 177   Type: BUS                      ------
+ ODSetElecConnect1[1  ]   connects to (ATS EFDR      )
+ ODSetElecConnect1[0  ]   connects to (GEN FDR       )
+ ODSetPhyConnect1[1  ]    connects to (SWBD GEN CB   )
+ ODSetPhyConnect1[0  ]    connects to (GEN FDR       )
+
+-- Component(GENERATOR     ) Id: 176   Type: SYNCHRONOUS GENERATOR    ------
+  ODPhyConnect1            connects to (GEN BUS       )
+
+-- Component(GEN BUS       ) Id: 175   Type: BUS                      ------
+ ODSetElecConnect1[1  ]   connects to (GEN FDR       )
+ ODSetElecConnect1[0  ]   connects to (GENERATOR     )
+ ODSetPhyConnect1[1  ]    connects to (GEN CB        )
+ ODSetPhyConnect1[0  ]    connects to (GENERATOR     )
+ ODSetBusSource[0  ]      connects to (GENERATOR     )
+
+-- Component(GEN CB        ) Id: 174   Type: PROTECTION               ------
+  ODPhyConnect1            connects to (GEN BUS       )
+  ODPhyConnect2            connects to (GEN FDR       )
+
+-- Component(GEN FDR       ) Id: 173   Type: CABLE                    ------
+  ODPhyConnect1            connects to (GEN CB        )
+  ODPhyConnect2            connects to (SWBD EBUS     )
+ ODPhyConnect3            connects to (--------------)
+ ODBus1                   connects to (GEN BUS       )
+ ODBus2                   connects to (SWBD EBUS     )
+ ODBus3                   connects to (--------------)
+
+-- Component(CSWBD MCB     ) Id: 172   Type: PROTECTION               ------
+  ODPhyConnect1            connects to (CSWBD FDR     )
+  ODPhyConnect2            connects to (E SWBD        )
+
+-- Component(CSWBD FCB-3   ) Id: 171   Type: PROTECTION               ------
+  ODPhyConnect1            connects to (E SWBD        )
+ ODPhyConnect2            connects to (CR HVAC FDR   )
+
+-- Component(CR HVAC       ) Id: 170   Type: INDUCTION MOTOR          ------
+  ODPhyConnect1            connects to (CR HVAC BUS   )
+  ODBus1                   connects to (CR HVAC BUS   )
+  ODSchedule               connects to (--------------)
+
+-- Component(CR HVAC FDR   ) Id: 169   Type: CABLE                    ------
+  ODPhyConnect1            connects to (CSWBD FCB-3   )
+  ODPhyConnect2            connects to (CR HVAC BUS   )
+ ODPhyConnect3            connects to (--------------)
+ ODBus1                   connects to (E SWBD        )
+ ODBus2                   connects to (CR HVAC BUS   )
+ ODBus3                   connects to (--------------)
+
+-- Component(CSWBD FCB-2   ) Id: 165   Type: PROTECTION               ------
+  ODPhyConnect1            connects to (E SWBD        )
+ ODPhyConnect2            connects to (CP-B FDR      )
+
+-- Component(CP-B FDR      ) Id: 164   Type: CABLE                    ------
+  ODPhyConnect1            connects to (CSWBD FCB-2   )
+  ODPhyConnect2            connects to (CP-B BUS      )
+ ODPhyConnect3            connects to (--------------)
+ ODBus1                   connects to (E SWBD        )
+ ODBus2                   connects to (CP-B BUS      )
+ ODBus3                   connects to (--------------)
+
+-- Component(CSWBD FCB-1   ) Id: 162   Type: PROTECTION               ------
+  ODPhyConnect1            connects to (E SWBD        )
+ ODPhyConnect2            connects to (CP-A FDR      )
+
+-- Component(CP-A FDR      ) Id: 161   Type: CABLE                    ------
+  ODPhyConnect1            connects to (CSWBD FCB-1   )
+  ODPhyConnect2            connects to (CP-A BUS      )
+ ODPhyConnect3            connects to (--------------)
+ ODBus1                   connects to (E SWBD        )
+ ODBus2                   connects to (CP-A BUS      )
+ ODBus3                   connects to (--------------)
+
+-- Component(CSWBD FDR     ) Id: 159   Type: CABLE                    ------
+  ODPhyConnect1            connects to (ATS L-BUS     )
+  ODPhyConnect2            connects to (CSWBD MCB     )
+  ODPhyConnect3            connects to (--------------)
+  ODBus1                   connects to (ATS L-BUS     )
+  ODBus2                   connects to (E SWBD        )
+  ODBus3                   connects to (--------------)
+
+-- Component(E SWBD        ) Id: 158   Type: BUS                      ------
+ ODSetElecConnect1[3  ]   connects to (CSWBD FDR     )
+ ODSetElecConnect1[2  ]   connects to (CR HVAC FDR   )
+ ODSetElecConnect1[1  ]   connects to (CP-B FDR      )
+ ODSetElecConnect1[0  ]   connects to (CP-A FDR      )
+ ODSetPhyConnect1[3  ]    connects to (CSWBD MCB     )
+ ODSetPhyConnect1[2  ]    connects to (CSWBD FCB-3   )
+ ODSetPhyConnect1[1  ]    connects to (CSWBD FCB-2   )
+ ODSetPhyConnect1[0  ]    connects to (CSWBD FCB-1   )
+
+-- Component(ATS L-BUS     ) Id: 157   Type: BUS                      ------
+ ODSetElecConnect1[1  ]   connects to (CSWBD FDR     )
+ ODSetElecConnect1[0  ]   connects to (ATS           )
+ ODSetPhyConnect1[1  ]    connects to (CSWBD FDR     )
+ ODSetPhyConnect1[0  ]    connects to (ATS           )
+
+-- Component(ATS           ) Id: 156   Type: *UNKNOWN*                ------
+  ODPhyConnect1            connects to (ATS E-BUS     )
+  ODPhyConnect2            connects to (ATS N-BUS     )
+  ODPhyConnect3            connects to (ATS L-BUS     )
+ ODBus1                   connects to (ATS E-BUS     )
+ ODBus2                   connects to (ATS N-BUS     )
+ ODBus3                   connects to (ATS L-BUS     )
+
+-- Component(SWBD ATS CB   ) Id: 155   Type: PROTECTION               ------
+  ODPhyConnect1            connects to (SWBD          )
+ ODPhyConnect2            connects to (ATS NDFR      )
+
+-- Component(ATS NDFR      ) Id: 154   Type: CABLE                    ------
+  ODPhyConnect1            connects to (SWBD ATS CB   )
+  ODPhyConnect2            connects to (ATS N-BUS     )
+ ODPhyConnect3            connects to (--------------)
+ ODBus1                   connects to (SWBD          )
+ ODBus2                   connects to (ATS N-BUS     )
+ ODBus3                   connects to (--------------)
+
+-- Component(SWBD GEN CB   ) Id: 152   Type: PROTECTION               ------
+  ODPhyConnect1            connects to (SWBD EBUS     )
+  ODPhyConnect2            connects to (ATS EFDR      )
+
+-- Component(ATS EFDR      ) Id: 145   Type: CABLE                    ------
+  ODPhyConnect1            connects to (SWBD GEN CB   )
+  ODPhyConnect2            connects to (ATS E-BUS     )
+ ODPhyConnect3            connects to (--------------)
+ ODBus1                   connects to (SWBD EBUS     )
+ ODBus2                   connects to (ATS E-BUS     )
+ ODBus3                   connects to (--------------)
+
+-- Component(ATS E-BUS     ) Id: 139   Type: BUS                      ------
+ ODSetElecConnect1[1  ]   connects to (ATS           )
+ ODSetElecConnect1[0  ]   connects to (ATS EFDR      )
+ ODSetPhyConnect1[1  ]    connects to (ATS           )
+ ODSetPhyConnect1[0  ]    connects to (ATS EFDR      )
+
+-- Component(LP-B FDR      ) Id: 131   Type: CABLE                    ------
+  ODPhyConnect1            connects to (TX-B SEC      )
+  ODPhyConnect2            connects to (LP-B BUS      )
+ ODPhyConnect3            connects to (--------------)
+ ODBus1                   connects to (TX-B SEC      )
+ ODBus2                   connects to (LP-B BUS      )
+ ODBus3                   connects to (--------------)
+
+-- Component(TX-B          ) Id: 129   Type: 2 WINDING TRANSFORMER    ------
+  ODPhyConnect1            connects to (TX-B PRI      )
+  ODPhyConnect2            connects to (TX-B SEC      )
+ ODPhyConnect3            connects to (--------------)
+ ODBus1                   connects to (TX-B PRI      )
+ ODBus2                   connects to (TX-B SEC      )
+ ODBus3                   connects to (--------------)
+
+-- Component(SWBD FCB-5    ) Id: 127   Type: PROTECTION               ------
+  ODPhyConnect1            connects to (SWBD          )
+ ODPhyConnect2            connects to (FDR-TX-B      )
+
+-- Component(FDR-TX-B      ) Id: 126   Type: CABLE                    ------
+  ODPhyConnect1            connects to (SWBD FCB-5    )
+  ODPhyConnect2            connects to (TX-B PRI      )
+ ODPhyConnect3            connects to (--------------)
+ ODBus1                   connects to (SWBD          )
+ ODBus2                   connects to (TX-B PRI      )
+ ODBus3                   connects to (--------------)
+
+-- Component(TX-B PRI      ) Id: 125   Type: BUS                      ------
+ ODSetElecConnect1[1  ]   connects to (TX-B          )
+ ODSetElecConnect1[0  ]   connects to (FDR-TX-B      )
+ ODSetPhyConnect1[1  ]    connects to (TX-B          )
+ ODSetPhyConnect1[0  ]    connects to (FDR-TX-B      )
+
+-- Component(LPA FDR       ) Id: 122   Type: CABLE                    ------
+  ODPhyConnect1            connects to (TX-A SEC      )
+  ODPhyConnect2            connects to (250A (TYP)    )
+  ODPhyConnect3            connects to (--------------)
+  ODBus1                   connects to (TX-A SEC      )
+  ODBus2                   connects to (LP-A BUS      )
+  ODBus3                   connects to (--------------)
+
+-- Component(TX-A          ) Id: 116   Type: 2 WINDING TRANSFORMER    ------
+  ODPhyConnect1            connects to (TX-A PRI      )
+  ODPhyConnect2            connects to (TX-A SEC      )
+ ODPhyConnect3            connects to (--------------)
+ ODBus1                   connects to (TX-A PRI      )
+ ODBus2                   connects to (TX-A SEC      )
+ ODBus3                   connects to (--------------)
+
+-- Component(SWBD FCB-4    ) Id: 112   Type: PROTECTION               ------
+  ODPhyConnect1            connects to (SWBD          )
+ ODPhyConnect2            connects to (FDR-TX-A      )
+
+-- Component(FDR-TX-A      ) Id: 111   Type: CABLE                    ------
+  ODPhyConnect1            connects to (SWBD FCB-4    )
+ODPhyConnect2            connects to (TX-A PRI      )
+ ODPhyConnect3            connects to (--------------)
+ ODBus1                   connects to (SWBD          )
+ ODBus2                   connects to (TX-A PRI      )
+ ODBus3                   connects to (--------------)
+
+-- Component(TX-A PRI      ) Id: 110   Type: BUS                      ------
+ ODSetElecConnect1[1  ]   connects to (TX-A          )
+ ODSetElecConnect1[0  ]   connects to (FDR-TX-A      )
+ ODSetPhyConnect1[1  ]    connects to (TX-A          )
+ ODSetPhyConnect1[0  ]    connects to (FDR-TX-A      )
+
+-- Component(SWBD FCB-3    ) Id: 109   Type: PROTECTION               ------
+  ODPhyConnect1            connects to (SWBD          )
+ ODPhyConnect2            connects to (PP-B FDR      )
+
+-- Component(PP-B FDR      ) Id: 108   Type: CABLE                    ------
+  ODPhyConnect1            connects to (SWBD FCB-3    )
+  ODPhyConnect2            connects to (PP-B BUS      )
+ ODPhyConnect3            connects to (--------------)
+ ODBus1                   connects to (SWBD          )
+ ODBus2                   connects to (PP-B BUS      )
+ ODBus3                   connects to (--------------)
+
+-- Component(SWBD FCB-2    ) Id: 106   Type: PROTECTION               ------
+  ODPhyConnect1            connects to (SWBD          )
+ ODPhyConnect2            connects to (PP-A FDR      )
+
+-- Component(PP-A FDR      ) Id: 102   Type: CABLE                    ------
+  ODPhyConnect1            connects to (SWBD FCB-2    )
+  ODPhyConnect2            connects to (400A (TYP)    )
+  ODPhyConnect3            connects to (--------------)
+  ODBus1                   connects to (SWBD          )
+  ODBus2                   connects to (PP-A BUS      )
+  ODBus3                   connects to (--------------)
+
+-- Component(BOP MTR       ) Id: 93    Type: INDUCTION MOTOR          ------
+  ODPhyConnect1            connects to (MCC           )
+ ODBus1                   connects to (MCC           )
+ ODSchedule               connects to (--------------)
+
+-- Component(MCC MCP-3     ) Id: 90    Type: PROTECTION               ------
+  ODPhyConnect1            connects to (MCC           )
+ ODPhyConnect2            connects to (MCC OL-3      )
+
+-- Component(PM-3          ) Id: 89    Type: INDUCTION MOTOR          ------
+  ODPhyConnect1            connects to (PM-3 BUS      )
+  ODBus1                   connects to (PM-3 BUS      )
+  ODSchedule               connects to (--------------)
+
+-- Component(PM-3 FDR      ) Id: 88    Type: CABLE                    ------
+  ODPhyConnect1            connects to (MCC OL-3      )
+  ODPhyConnect2            connects to (PM-3 BUS      )
+ ODPhyConnect3            connects to (--------------)
+ ODBus1                   connects to (MCC           )
+ ODBus2                   connects to (PM-3 BUS      )
+ ODBus3                   connects to (--------------)
+
+-- Component(PM-3 BUS      ) Id: 87    Type: BUS                      ------
+ ODSetElecConnect1[1  ]   connects to (PM-3          )
+ ODSetElecConnect1[0  ]   connects to (PM-3 FDR      )
+ ODSetPhyConnect1[1  ]    connects to (PM-3          )
+ ODSetPhyConnect1[0  ]    connects to (PM-3 FDR      )
+ ODSetBusLoad[0  ]        connects to (PM-3          )
+
+-- Component(MCC MCP-2     ) Id: 86    Type: PROTECTION               ------
+  ODPhyConnect1            connects to (MCC           )
+ ODPhyConnect2            connects to (MCC OL-2      )
+
+-- Component(PM-2          ) Id: 85    Type: INDUCTION MOTOR          ------
+  ODPhyConnect1            connects to (PM-2 BUS      )
+  ODBus1                   connects to (PM-2 BUS      )
+  ODSchedule               connects to (--------------)
+
+-- Component(PM-2 FDR      ) Id: 84    Type: CABLE                    ------
+  ODPhyConnect1            connects to (MCC OL-2      )
+  ODPhyConnect2            connects to (PM-2 BUS      )
+ ODPhyConnect3            connects to (--------------)
+ ODBus1                   connects to (MCC           )
+ ODBus2                   connects to (PM-2 BUS      )
+ ODBus3                   connects to (--------------)
+
+-- Component(PM-2 BUS      ) Id: 83    Type: BUS                      ------
+ ODSetElecConnect1[1  ]   connects to (PM-2          )
+ ODSetElecConnect1[0  ]   connects to (PM-2 FDR      )
+ ODSetPhyConnect1[1  ]    connects to (PM-2          )
+ ODSetPhyConnect1[0  ]    connects to (PM-2 FDR      )
+ ODSetBusLoad[0  ]        connects to (PM-2          )
+
+-- Component(MCC MCP-1     ) Id: 82    Type: PROTECTION               ------
+  ODPhyConnect1            connects to (MCC           )
+ ODPhyConnect2            connects to (MCC OL-1      )
+
+-- Component(PM-1          ) Id: 81    Type: INDUCTION MOTOR          ------
+  ODPhyConnect1            connects to (PM-1 BUS      )
+  ODBus1                   connects to (PM-1 BUS      )
+  ODSchedule               connects to (--------------)
+
+-- Component(PM-1 FDR      ) Id: 80    Type: CABLE                    ------
+  ODPhyConnect1            connects to (MCC OL-1      )
+  ODPhyConnect2            connects to (PM-1 BUS      )
+ ODPhyConnect3            connects to (--------------)
+ ODBus1                   connects to (MCC           )
+ ODBus2                   connects to (PM-1 BUS      )
+ ODBus3                   connects to (--------------)
+
+-- Component(PM-1 BUS      ) Id: 79    Type: BUS                      ------
+ ODSetElecConnect1[1  ]   connects to (PM-1          )
+ ODSetElecConnect1[0  ]   connects to (PM-1 FDR      )
+ ODSetPhyConnect1[1  ]    connects to (PM-1          )
+ ODSetPhyConnect1[0  ]    connects to (PM-1 FDR      )
+ ODSetBusLoad[0  ]        connects to (PM-1          )
+
+-- Component(SWBD FCB-1    ) Id: 78    Type: PROTECTION               ------
+  ODPhyConnect1            connects to (SWBD          )
+ ODPhyConnect2            connects to (MCC FDR       )
+
+-- Component(MCC FDR       ) Id: 77    Type: CABLE                    ------
+  ODPhyConnect1            connects to (SWBD FCB-1    )
+ODPhyConnect2            connects to (MCC MCB       )
+ODPhyConnect3            connects to (--------------)
+ODBus1                   connects to (SWBD          )
+ODBus2                   connects to (MCC           )
+ODBus3                   connects to (--------------)
+
+-- Component(MCC           ) Id: 76    Type: BUS                      ------
+ ODSetElecConnect1[4  ]   connects to (MCC FDR       )
+ ODSetElecConnect1[3  ]   connects to (PM-3 FDR      )
+ ODSetElecConnect1[2  ]   connects to (PM-2 FDR      )
+ ODSetElecConnect1[1  ]   connects to (PM-1 FDR      )
+ ODSetElecConnect1[0  ]   connects to (BOP MTR       )
+ ODSetPhyConnect1[4  ]    connects to (MCC MCB       )
+ ODSetPhyConnect1[3  ]    connects to (BOP MTR       )
+ ODSetPhyConnect1[2  ]    connects to (MCC MCP-3     )
+ ODSetPhyConnect1[1  ]    connects to (MCC MCP-2     )
+ ODSetPhyConnect1[0  ]    connects to (MCC MCP-1     )
+ ODSetBusLoad[0  ]        connects to (BOP MTR       )
+
+-- Component(SWDB MCB      ) Id: 75    Type: PROTECTION               ------
+  ODPhyConnect1            connects to (SWBD FDR      )
+  ODPhyConnect2            connects to (SWBD          )
+
+-- Component(SWBD FDR      ) Id: 74    Type: CABLE                    ------
+  ODPhyConnect1            connects to (T-1 SEC       )
+  ODPhyConnect2            connects to (SWDB MCB      )
+  ODPhyConnect3            connects to (--------------)
+  ODBus1                   connects to (T-1 SEC       )
+  ODBus2                   connects to (SWBD          )
+  ODBus3                   connects to (--------------)
+
+-- Component(SWBD          ) Id: 73    Type: BUS                      ------
+ ODSetElecConnect1[7  ]   connects to (ATS NDFR      )
+ ODSetElecConnect1[6  ]   connects to (BOP LOAD      )
+ ODSetElecConnect1[5  ]   connects to (FDR-TX-B      )
+ ODSetElecConnect1[4  ]   connects to (FDR-TX-A      )
+ ODSetElecConnect1[3  ]   connects to (PP-B FDR      )
+ ODSetElecConnect1[2  ]   connects to (PP-A FDR      )
+ ODSetElecConnect1[1  ]   connects to (MCC FDR       )
+ ODSetElecConnect1[0  ]   connects to (SWBD FDR      )
+ ODSetPhyConnect1[7  ]    connects to (BOP LOAD      )
+ ODSetPhyConnect1[6  ]    connects to (SWBD ATS CB   )
+ ODSetPhyConnect1[5  ]    connects to (SWBD FCB-5    )
+ ODSetPhyConnect1[4  ]    connects to (SWBD FCB-4    )
+ ODSetPhyConnect1[3  ]    connects to (SWBD FCB-3    )
+ ODSetPhyConnect1[2  ]    connects to (SWBD FCB-2    )
+ ODSetPhyConnect1[1  ]    connects to (SWBD FCB-1    )
+ ODSetPhyConnect1[0  ]    connects to (SWDB MCB      )
+ ODSetBusLoad[0  ]        connects to (BOP LOAD      )
+
+-- Component(T-1 HVFS      ) Id: 72    Type: PROTECTION               ------
+  ODPhyConnect1            connects to (UTILITY       )
+  ODPhyConnect2            connects to (T-1 PRI       )
+
+-- Component(T-1 SEC       ) Id: 71    Type: BUS                      ------
+ ODSetElecConnect1[1  ]   connects to (SWBD FDR      )
+ ODSetElecConnect1[0  ]   connects to (T-1           )
+ ODSetPhyConnect1[1  ]    connects to (SWBD FDR      )
+ ODSetPhyConnect1[0  ]    connects to (T-1           )
+
+-- Component(T-1           ) Id: 70    Type: 2 WINDING TRANSFORMER    ------
+  ODPhyConnect1            connects to (T-1 PRI       )
+ ODPhyConnect2            connects to (T-1 SEC       )
+ ODPhyConnect3            connects to (--------------)
+ ODBus1                   connects to (T-1 PRI       )
+ ODBus2                   connects to (T-1 SEC       )
+ ODBus3                   connects to (--------------)
+
+-- Component(T-1 PRI       ) Id: 69    Type: BUS                      ------
+ ODSetElecConnect1[1  ]   connects to (UTILITY       )
+ ODSetElecConnect1[0  ]   connects to (T-1           )
+ ODSetPhyConnect1[1  ]    connects to (T-1 HVFS      )
+ ODSetPhyConnect1[0  ]    connects to (T-1           )
+ ODSetBusSource[0  ]      connects to (UTILITY       )
+
+-- Component(UTILITY       ) Id: 68    Type: UTILITY                  ------
+  ODPhyConnect1            connects to (T-1 HVFS      )
+
+-- Check next generated id for validity.
+ 
+-- Map protective devices to new libraries due to naming convention changes.
+
+#######################################################
+###
+### Report finished: Fri Dec 02 08:12:43 2016
+###
+### found 0 errors
+###
+#######################################################

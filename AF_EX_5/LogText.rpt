@@ -1,0 +1,71 @@
+  Log Report Saved in : C:\PTW32\Projects\SKM_Class_102_Projects\AF_EX_7\LogText.rpt
+  System: Load Analysis Includes All Loads
+  System: Dec 19, 2018     08:04:35
+  System: <<< Running Demand Load Study >>>
+  System: *PP-A, At Circuit =   1, Category: General Load Not Defined in Library
+  System: *PP-A, At Circuit =   2, Category: General Load Not Defined in Library
+  System: *PP-B, At Circuit =   1, Category: General Load Not Defined in Library
+  System: *PP-B, At Circuit =   2, Category: General Load Not Defined in Library
+  System: *LP-A, At Circuit =   2, Category: Office Lighting Not Defined in Library
+  System: *PP-A, At Circuit =   7, Category: General Load Not Defined in Library
+  System: *PP-A, At Circuit =   8, Category: General Load Not Defined in Library
+  System: *PP-B, At Circuit =   7, Category: General Load Not Defined in Library
+  System: *PP-B, At Circuit =   8, Category: General Load Not Defined in Library
+  System: *CP-B, At Circuit =   1, Category: General Load Not Defined in Library
+  System: *LP-A, At Circuit =   8, Category: Office Lighting Not Defined in Library
+  System: *PP-A, At Circuit =  13, Category: General Load Not Defined in Library
+  System: *PP-A, At Circuit =  14, Category: General Load Not Defined in Library
+  System: *PP-B, At Circuit =  13, Category: General Load Not Defined in Library
+  System: *PP-B, At Circuit =  14, Category: General Load Not Defined in Library
+  System: *CP-B, At Circuit =   7, Category: General Load Not Defined in Library
+  System: *LP-A, At Circuit =  14, Category: Office Lighting Not Defined in Library
+  System: *PP-A, At Circuit =  19, Category: General Load Not Defined in Library
+  System: *PP-A, At Circuit =  20, Category: General Load Not Defined in Library
+  System: *PP-B, At Circuit =  19, Category: General Load Not Defined in Library
+  System: *PP-B, At Circuit =  20, Category: General Load Not Defined in Library
+  System: *CP-B, At Circuit =  13, Category: General Load Not Defined in Library
+  System: *LP-B, At Circuit =  18, Category: Office Lighting Not Defined in Library
+  System: *PP-A, At Circuit =  25, Category: General Load Not Defined in Library
+  System: *PP-A, At Circuit =  26, Category: General Load Not Defined in Library
+  System: *PP-B, At Circuit =  25, Category: General Load Not Defined in Library
+  System: *PP-B, At Circuit =  26, Category: General Load Not Defined in Library
+  System: *CP-B, At Circuit =  19, Category: General Load Not Defined in Library
+  System: *LP-B, At Circuit =  24, Category: Office Lighting Not Defined in Library
+  System: *LP-B, At Circuit =  26, Category: Office Lighting Not Defined in Library
+  System: *CP-A, At Circuit =  25, Category: General Load Not Defined in Library
+  System: *LP-B, At Circuit =  28, Category: Office Lighting Not Defined in Library
+  System: *CP-B, At Circuit =  25, Category: General Load Not Defined in Library
+  System: *LP-B, At Circuit =  30, Category: Office Lighting Not Defined in Library
+  System: *LP-B, At Circuit =  32, Category: Office Lighting Not Defined in Library
+  System: *LP-B, At Circuit =  34, Category: Office Lighting Not Defined in Library
+  System: *LP-B, At Circuit =  36, Category: Office Lighting Not Defined in Library
+  System: *LP-B, At Circuit =  38, Category: Office Lighting Not Defined in Library
+  System: *LP-B, At Circuit =  40, Category: Office Lighting Not Defined in Library
+  System: *LP-B, At Circuit =  42, Category: Office Lighting Not Defined in Library
+  System: Dec 19, 2018     08:04:35  Begin Demand Load Analysis
+  System: Dec 19, 2018     08:04:35  Finish Demand Load Reading Input Data
+  System: Dec 19, 2018     08:04:35  Finish Demand Load Find Loops
+  System: Dec 19, 2018     08:04:35  End Demand Load Analysis
+  System:   Writing Demand Load Report: 
+  System:   Demand Load Study Report Saved in: 
+  System: C:\PTW32\PROJECTS\SKM_CLASS_102_PROJECTS\AF_EX_7\DL.RPT
+  System: Dec 19, 2018     08:04:35
+  System: <<< End Demand Load Study >>>
+  System: <<< Running Newton Load Flow Study  >>>
+  System: Dec 19, 2018     08:04:35
+  System: <<< Running Load Flow >>>
+  System: Dec 19, 2018     08:04:36 End of Load Flow Input Data Reading
+  System:   Writing Load Flow Report: 
+  System:   Load Flow Study Report Saved in: 
+  System: C:\PTW32\PROJECTS\SKM_CLASS_102_PROJECTS\AF_EX_7\LF.RPT
+  System: Dec 19, 2018     08:04:36
+  System: <<< End Load Flow Study >>>
+  System: Dec 19, 2018     08:04:36
+  System: <<< Running Short-Circuit Study >>>
+   Running 3PH fault...  
+   Writing to Report and Data Base...  
+   Fault studies completed ...  
+  System:   Short-Circuit Study Report Saved In: 
+  System: C:\PTW32\PROJECTS\SKM_CLASS_102_PROJECTS\AF_EX_7\SC.RPT
+  System: Dec 19, 2018     08:04:36
+  System: <<< End Short-Circuit Study >>>

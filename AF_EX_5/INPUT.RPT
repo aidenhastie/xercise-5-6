@@ -1,0 +1,209 @@
+
+ 
+ 
+ 
+ 
+ 
+ TAB 19 - CLASS PROBLEM 2 - EMERGENCY MODE
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Dec 19, 2018     08:04:35                                              Page 1
+ ------------------------------------------------------------------------------
+  ALL INFORMATION PRESENTED IS FOR REVIEW, APPROVAL
+  INTERPRETATION AND APPLICATION BY A REGISTERED ENGINEER ONLY
+  SKM DISCLAIMS ANY RESPONSIBILITY AND LIABILITY RESULTING
+  FROM THE USE AND INTERPRETATION OF THIS SOFTWARE.
+  ------------------------------------------------------------------------------
+  SKM POWER*TOOLS FOR WINDOWS 
+  INPUT DATA REPORT 
+  COPYRIGHT SKM SYSTEMS ANALYSIS, INC. 1995-2019
+ ------------------------------------------------------------------------------
+  ALL PU VALUES ARE EXPRESSED ON A 100 MVA BASE.
+
+  Dec 19, 2018     08:04:35                                              Page 2
+ 
+ 
+ 
+
+                                           FEEDER  INPUT  DATA   
+ ===============================================================================================================
+ CABLE         FEEDER FROM     FEEDER TO       QTY  VOLTS   LENGTH            FEEDER 
+ NAME          NAME            NAME            /PH  L-L                   SIZE       TYPE 
+ ===============================================================================================================
+ ATS NDFR      SWBD            ATS N-BUS        3    240    5.0  FEET     350     Copper
+               Duct Material:     Magnetic     Insulation Type:        PVC     Insulation Class:       THWN
+               +/-  Impedance: 0.0378 + J  0.0491  Ohms/1000 ft      0.1094 + J  0.1421  PU
+               Z0   Impedance: 0.1191 + J  0.1209  Ohms/1000 ft      0.3446 + J  0.3498  PU
+
+ CP-A FDR      E SWBD          CP-A BUS         2    240   50.0  FEET     3/0     Copper
+               Duct Material:     Magnetic     Insulation Type:        PVC     Insulation Class:       THWN
+               +/-  Impedance: 0.0805 + J  0.0519  Ohms/1000 ft        3.49 + J    2.25  PU
+               Z0   Impedance: 0.2537 + J  0.1278  Ohms/1000 ft       11.01 + J    5.55  PU
+
+ CP-B FDR      E SWBD          CP-B BUS         2    240   60.0  FEET     3/0     Copper
+               Duct Material:     Magnetic     Insulation Type:        PVC     Insulation Class:       THWN
+               +/-  Impedance: 0.0805 + J  0.0519  Ohms/1000 ft        4.19 + J    2.70  PU
+               Z0   Impedance: 0.2537 + J  0.1278  Ohms/1000 ft       13.21 + J    6.66  PU
+
+ CR HVAC FDR   E SWBD          CR HVAC BUS      1    240   40.0  FEET       1     Copper
+               Duct Material:     Magnetic     Insulation Type:        PVC     Insulation Class:       THWN
+               +/-  Impedance: 0.1600 + J  0.0570  Ohms/1000 ft       11.11 + J    3.96  PU
+               Z0   Impedance: 0.5042 + J  0.1403  Ohms/1000 ft       35.01 + J    9.74  PU
+
+ CSWBD FDR     ATS L-BUS       E SWBD           3    240  100.0  FEET     350     Copper
+               Duct Material:     Magnetic     Insulation Type:        PVC     Insulation Class:       THWN
+               +/-  Impedance: 0.0378 + J  0.0491  Ohms/1000 ft        2.19 + J    2.84  PU
+               Z0   Impedance: 0.1191 + J  0.1209  Ohms/1000 ft        6.89 + J    7.00  PU
+
+ FDR-TX-A      SWBD            TX-A PRI         1    240  200.0  FEET       2     Copper
+               Duct Material:     Magnetic     Insulation Type:        PVC     Insulation Class:       THWN
+               +/-  Impedance: 0.2020 + J  0.0585  Ohms/1000 ft       70.14 + J   20.31  PU
+               Z0   Impedance: 0.6366 + J  0.1440  Ohms/1000 ft      221.04 + J   50.00  PU
+
+ FDR-TX-B      SWBD            TX-B PRI         1    240  200.0  FEET       2     Copper
+               Duct Material:     Magnetic     Insulation Type:        PVC     Insulation Class:       THWN
+               +/-  Impedance: 0.2020 + J  0.0585  Ohms/1000 ft       70.14 + J   20.31  PU
+               Z0   Impedance: 0.6366 + J  0.1440  Ohms/1000 ft      221.04 + J   50.00  PU
+
+ LPA FDR       TX-A SEC        LP-A BUS         1    240   10.0  FEET     250     Copper
+               Duct Material:     Magnetic     Insulation Type:        PVC     Insulation Class:       THWN
+               +/-  Impedance: 0.0552 + J  0.0495  Ohms/1000 ft      0.9583 + J  0.8594  PU
+               Z0   Impedance: 0.1739 + J  0.1219  Ohms/1000 ft        3.02 + J    2.12  PU
+
+ LP-B FDR      TX-B SEC        LP-B BUS         1    240   10.0  FEET     250     Copper
+               Duct Material:     Magnetic     Insulation Type:        PVC     Insulation Class:       THWN
+               +/-  Impedance: 0.0552 + J  0.0495  Ohms/1000 ft      0.9583 + J  0.8594  PU
+               Z0   Impedance: 0.1739 + J  0.1219  Ohms/1000 ft        3.02 + J    2.12  PU
+
+
+  Dec 19, 2018     08:04:35                                              Page 3
+ 
+ 
+ 
+
+                                           FEEDER  INPUT  DATA   
+ ===============================================================================================================
+ CABLE         FEEDER FROM     FEEDER TO       QTY  VOLTS   LENGTH            FEEDER 
+ NAME          NAME            NAME            /PH  L-L                   SIZE       TYPE 
+ ===============================================================================================================
+ MCC FDR       SWBD            MCC              4    240  175.0  FEET     350     Copper
+               Duct Material:     Magnetic     Insulation Type:        PVC     Insulation Class:       THWN
+               +/-  Impedance: 0.0378 + J  0.0491  Ohms/1000 ft        2.87 + J    3.73  PU
+               Z0   Impedance: 0.1191 + J  0.1209  Ohms/1000 ft        9.05 + J    9.18  PU
+
+ PM-1 FDR      MCC             PM-1 BUS         1    240  250.0  FEET       4     Copper
+               Duct Material:     Magnetic     Insulation Type:        PVC     Insulation Class:       THWN
+               +/-  Impedance: 0.3210 + J  0.0632  Ohms/1000 ft      139.32 + J   27.43  PU
+               Z0   Impedance:   1.01 + J  0.1556  Ohms/1000 ft      439.06 + J   67.53  PU
+
+ PM-2 FDR      MCC             PM-2 BUS         1    240  150.0  FEET       1     Copper
+               Duct Material:     Magnetic     Insulation Type:        PVC     Insulation Class:       THWN
+               +/-  Impedance: 0.1600 + J  0.0570  Ohms/1000 ft       41.67 + J   14.84  PU
+               Z0   Impedance: 0.5042 + J  0.1403  Ohms/1000 ft      131.30 + J   36.54  PU
+
+ PM-3 FDR      MCC             PM-3 BUS         1    240  325.0  FEET     2/0     Copper
+               Duct Material:     Magnetic     Insulation Type:        PVC     Insulation Class:       THWN
+               +/-  Impedance: 0.1020 + J  0.0533  Ohms/1000 ft       57.55 + J   30.07  PU
+               Z0   Impedance: 0.3214 + J  0.1312  Ohms/1000 ft      181.35 + J   74.03  PU
+
+ PP-A FDR      SWBD            PP-A BUS         2    240   20.0  FEET     3/0     Copper
+               Duct Material:     Magnetic     Insulation Type:        PVC     Insulation Class:       THWN
+               +/-  Impedance: 0.0805 + J  0.0519  Ohms/1000 ft        1.40 + J  0.9010  PU
+               Z0   Impedance: 0.2537 + J  0.1278  Ohms/1000 ft        4.40 + J    2.22  PU
+
+ PP-B FDR      SWBD            PP-B BUS         2    240  225.0  FEET     3/0     Copper
+               Duct Material:     Magnetic     Insulation Type:        PVC     Insulation Class:       THWN
+               +/-  Impedance: 0.0805 + J  0.0519  Ohms/1000 ft       15.72 + J   10.14  PU
+               Z0   Impedance: 0.2537 + J  0.1278  Ohms/1000 ft       49.55 + J   24.96  PU
+
+ SWBD FDR      T-1 SEC         SWBD             1    240    5.0  FEET    2500     Copper
+               Duct Material:       Busway     Insulation Type:      Epoxy     Insulation Class:    Class B
+               +/-  Impedance: 0.0055 + J  0.0031  Ohms/1000 ft      0.0477 + J  0.0269  PU
+               Z0   Impedance: 0.1375 + J  0.0775  Ohms/1000 ft        1.19 + J  0.6727  PU
+
+
+  Dec 19, 2018     08:04:35                                              Page 4
+ 
+ 
+ 
+
+                            TRANSFORMER  INPUT  DATA
+ =============================================================================================
+ TRANSFORMER    PRIMARY RECORD      VOLTS   * SECONDARY RECORD    VOLTS   FULL-LOAD    NOMINAL
+ NAME           NO NAME             L-L       NO NAME             L-L     KVA          KVA   
+ =============================================================================================
+ T-1            T-1 PRI        D   480.00   T-1 SEC        YG    240.00 1600.00      1600.00
+                Pos. Seq. Z%:    0.650 + J   5.67    (Zpu  0.406 + j   3.55 )    Shell Type
+                Zero Seq. Z%:    0.650 + J   5.67    (Sec  0.406 + j   3.55 Pri  Open)
+                Taps  Pri. 0.000 %  Sec. 0.000 %  Phase Shift (Pri. Leading Sec.):  30.00 Deg.
+
+ TX-A           TX-A PRI       D   240.00   TX-A SEC       YG    240.00   45.00        45.00
+                Pos. Seq. Z%:     1.55 + J   4.49    (Zpu  34.41 + j  99.79 )    Shell Type
+                Zero Seq. Z%:     1.55 + J   4.49    (Sec  34.41 + j  99.79 Pri  Open)
+                Taps  Pri. 0.000 %  Sec. 0.000 %  Phase Shift (Pri. Leading Sec.):  30.00 Deg.
+
+ TX-B           TX-B PRI       D   240.00   TX-B SEC       YG    240.00   75.00        75.00
+                Pos. Seq. Z%:     2.06 + J   3.07    (Zpu  27.49 + j  40.96 )    Shell Type
+                Zero Seq. Z%:     2.06 + J   3.07    (Sec  27.49 + j  40.96 Pri  Open)
+                Taps  Pri. 0.000 %  Sec. 0.000 %  Phase Shift (Pri. Leading Sec.):  30.00 Deg.
+
+
+  Dec 19, 2018     08:04:35                                              Page 5
+ 
+ 
+ 
+
+                             GENERATION  DATA
+ ------------------------------------------------------------------------------
+ BUS NAME       GENERATION                VOLT    SIZE   InitKW  MaxKVAR   TYPE
+ ------------------------------------------------------------------------------
+ T-1 PRI        UTILITY                1 pu                                  SB 
+                Three Phase   Contribution:   70.00 MVA  X/R :    3.20
+                Line to Earth Contribution: 0.00000 MVA  X/R :    8.00
+                Pos  sequence impedance (100 MVA base) 0.4261 + J    1.36 PU 
+                Zero sequence impedance (100 MVA base) Infinite
+
+
+  Dec 19, 2018     08:04:35                                              Page 6
+ 
+ 
+ 
+
+
+                              ENERGY  AUDIT  LOADS
+ ------------------------------------------------------------------------------
+ BUS  NAME      LOAD NAME      VOLTS    SIZE        LOADTYPE    PF     LAG/LEAD
+ ------------------------------------------------------------------------------
+ SWBD           BOP LOAD       240.00 100.00*1.00 kVA   KVA   0.80         LAG
+
+  Dec 19, 2018     08:04:35                                              Page 7
+ 
+ 
+ 
+
+
+                                MOTOR  LOAD  DATA
+ ------------------------------------------------------------------------------
+ BUS  NAME         LOAD NAME       VOLT    SIZE     #    TYPE  EFF      PF  
+ ------------------------------------------------------------------------------
+ CR HVAC BUS       CR HVAC           240     80.0*  1 kVA KVA 0.84  0.80 LAG
+ MCC               BOP MTR           240    323.0*  1 HP  KVA 0.84  0.85 LAG
+ PM-1 BUS          PM-1              240     50.0*  1 HP  KVA 0.84  0.85 LAG
+ PM-2 BUS          PM-2              240     75.0*  1 HP  KVA 0.86  0.85 LAG
+ PM-3 BUS          PM-3              240    100.0*  1 HP  KVA 0.88  0.85 LAG

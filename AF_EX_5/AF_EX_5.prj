@@ -1,0 +1,117 @@
+[Library]
+DemandLoadLibrary=C:\PTW32\Projects\SKM_Class_102_Projects\AF_EX_5\ANSI.DLD
+ProtectionLibrary=C:\PTW32\Projects\SKM_Class_102_Projects\AF_EX_5\AF_EX_5.lib
+DocsPath=1
+[Application]
+Sizing=0
+Wirings=0
+AppComponentNameLen=0
+[TCC]
+AutoUpdateAF=0
+[One-Line]
+ColorUser0=0
+ColorUser1=128
+ColorUser2=32768
+ColorUser3=4194304
+ColorUser4=8388736
+ColorUser5=16512
+ColorUser6=8421376
+ColorUser7=4259584
+ColorBackground=16777215
+ColorSelected=16711680
+ColorOutOfService=12632256
+ColorDevEvalFailure=255
+NotEnergized=5353120
+Color3Phase=11350459
+DataStateComplete=0
+DataStateVerified=0
+DataStateEstimated=33023
+DataStateIncomplete=4259584
+FontDeviceName=Times New Roman,Regular,10
+FontDataBlock=Times New Roman,Regular,10
+FontTextBlock=Times New Roman,Regular,10
+DatablockLoad=0
+DisplayEnergized=1
+GridX=3
+GridY=3
+SymbolDefaults=10,-1=2723,1,1 20,-1=16043,1,1 30,0=8559,1,1 30,1=32396,1,1 30,2=1019,1,1 30,3=1035,1,1 30,4=2728,1,1 40,-1=9829,1,1 50,-1=11220,1,1 60,0=19541,1,1 60,1=2306,1,1 60,2=2518,1,1 60,3=2590,1,1 70,-1=4002,1,1 80,-1=4341,1,1 90,-1=14595,1,1 100,-1=5988,1,1 110,-1=15901,1,1 120,-1=4023,1,1 510,-1=25397,1,1 250,-1=31981,0,0 270,-1=28662,1,1 112,11001=28920,1,1 112,11002=29321,1,1 112,11003=29605,1,1 112,11004=29765,1,1 112,11021=30415,1,1 112,11022=1308,1,1 112,11023=8094,1,1 112,11041=17006,1,1 112,11042=17656,1,1 112,11061=8799,1,1 112,11062=18155,1,1 112,11063=28542,1,1 112,11081=19469,1,1 112,11082=21918,1,1 112,11101=23580,1,1 112,11102=24070,0,0 112,11111=19724,0,0 112,11112=3270,1,1 112,11113=19597,1,1 112,11114=19610,0,0 130,0=24674,1,1 130,1=26196,1,1 130,2=27224,1,1 130,3=28243,1,1 130,4=29262,1,1 260,0=742,1,1 260,1=1111,1,1 260,2=2082,1,1 230,-1=7225,1,1 240,-1=6706,1,1 400,-1=31576,1,1 410,-1=30480,1,1 420,-1=29265,1,1 430,-1=27430,1,1 440,-1=27070,1,1 450,-1=31011,1,1 470,-1=15309,1,1 480,-1=11202,1,1 490,-1=19173,1,1 460,-1=10660,1,1 500,-1=25487,1,1
+IECSymbolDefaults=10,-1=2723,1,1 20,-1=16043,1,1 30,0=30325,1,1 30,1=32527,1,1 30,2=1809,1,1 30,3=1901,1,1 30,4=28088,1,1 40,-1=27546,1,1 50,-1=11220,1,1 60,0=19541,1,1 60,1=2306,1,1 60,2=2518,1,1 60,3=2590,1,1 70,-1=4002,1,1 80,-1=4341,1,1 90,-1=14595,1,1 100,-1=27333,1,1 110,-1=15901,1,1 120,-1=4023,1,1 510,-1=25397,1,1 250,-1=31981,0,0 270,-1=28662,1,1 112,11001=28920,1,1 112,11002=29321,1,1 112,11003=29605,1,1 112,11004=29765,1,1 112,11021=30415,1,1 112,11022=1308,1,1 112,11023=7606,1,1 112,11041=17006,1,1 112,11042=17656,1,1 112,11061=28702,1,1 112,11062=7991,1,1 112,11063=28542,1,1 112,11081=19469,1,1 112,11082=21918,1,1 112,11101=23580,1,1 112,11102=24070,0,0 112,11111=28920,0,0 112,11112=28920,1,1 112,11113=28920,1,1 112,11114=28920,0,0 130,0=24674,1,1 130,1=26196,1,1 130,2=27224,1,1 130,3=28243,1,1 130,4=29262,1,1 260,0=742,1,1 260,1=1111,1,1 260,2=2082,1,1 230,-1=7225,1,1 240,-1=6706,1,1 400,-1=31576,1,1 410,-1=30480,1,1 420,-1=29265,1,1 430,-1=27430,1,1 440,-1=27070,1,1 450,-1=31011,1,1 470,-1=15309,1,1 480,-1=11202,1,1 490,-1=19173,1,1 460,-1=10660,1,1 500,-1=25487,1,1
+OnelineSave=0
+ColorAllSymbol=1
+LogfontDeviceName=-17,0,0,0,0,0,0,0,0,0,0,0,0
+LogfontDatablock=-17,0,0,0,0,0,0,0,0,0,0,0,0
+LogfontTextblock=-17,0,0,0,0,0,0,0,0,0,0,0,0
+ZoomStep=20
+VerticalSpacing=3
+HorizontalSpacing=3
+BusThickness=1
+LineThickness=0
+BusNode=1
+ScheduleXSpacing=5
+ScheduleYSpacing=5
+ScheduleAutoArrange=1
+ColorUser8=5723991
+ColorUser9=2302893
+ColorUser10=14109482
+ColorUser11=8045953
+ColorUser12=16756637
+ColorUser13=13684777
+ColorUser14=12312297
+LastZoom=0
+[Database]
+LastVersion=0
+[Report Viewer]
+ShowHeader=1
+ReportViewerTitle=SKM Systems Analysis, Inc.
+ReportViewerPicPath=C:\PTW32\bin\Resource\skm.bmp
+ReportViewerPicPosX=7
+ReportViewerPicPosY=0
+ReportViewerPicSizeX=50
+ReportViewerPicSizeY=50
+BodyFont=-17,0,0,0,700,0,0,0,2,3,2,1,2,PIXymbolsExtended
+BodyMarginTop=0.382
+BodyMarginBottom=0.382
+BodyMarginLeft=0.243
+BodyMarginRight=0.243
+[ProjectDatabase]
+Version=6.5.06302008
+[DeviceEvaluation]
+VoltageRatingCriteria=100.000000
+SymmetricalDutyCriteria=100.000000
+AsymmetricalDutyCriteria=100.000000
+ContinuousCurrentCriteria=100.000000
+DesignCurrentCriteria=100.000000
+BusVoltageDropCriteria=5.000000
+BranchVoltageDropCriteria=3.000000
+GeneratorSizeCriteria=100.000000
+OneNodeVoltageDropCriteria=10.000000
+VoltageRatingMarginal=100.000000
+SymmetricalDutyMarginal=100.000000
+AsymmetricalDutyMarginal=100.000000
+ContinuousCurrentMarginal=100.000000
+DesignCurrentMarginal=100.000000
+BusVoltageDropMarginal=5.000000
+BranchVoltageDropMarginal=3.000000
+GeneratorSizeMarginal=100.000000
+OneNodeVoltageDropMarginal=10.000000
+IsolatedSystem=1
+UnconnectedComponents=1
+Missing Library Reference=1
+Missing System Nominal Voltage=1
+Missing Other Input Data=1
+ShortCircuitRating=1
+ContinuousRating=1
+ScheduleCircuits=1
+Not Evaluated=0
+[Fault]
+MotorContribution=1
+[Arc Flash]
+EnableEENotes=0
+[OPF]
+ReportName=0
+[Visualizer]
+VisualizerFormat=Format1
+[LoadAnalysis]
+MotorLoadFactor=1.0
+[ReportFormat]
+line_page=55

@@ -1,0 +1,75 @@
+  Log Report Saved in : C:\PTW32\lib\Default\LogText.rpt
+  System: Sep 21, 2017     16:19:46
+  System:   Input Data Report Saved in : 
+  System: C:\PTW32\lib\Default\Evaluation_Input.rpt
+- Warning:  CBL-0001 , missing bus connection.
+- Warning:  CBL-0088 , missing bus connection.
+- Warning:  CBL-0089 , missing bus connection.
+- Warning:  CBL-0090 , missing bus connection.
+- Warning:  CBL-0091 , missing bus connection.
+- Warning:  CBL-0092 , missing bus connection.
+- Warning:  CBL-0093 , missing bus connection.
+- Warning:  CBL-0094 , missing bus connection.
+- Warning:  CBL-0095 , missing bus connection.
+- Warning:  CBL-0096 , missing bus connection.
+- Warning:  CBL-0097 , missing bus connection.
+- Warning:  CBL-0098 , missing bus connection.
+- Warning:  CBL-0099 , missing bus connection.
+- Warning:  CBL-0100 , missing bus connection.
+- Warning:  CBL-0101 , missing bus connection.
+- Warning:  CBL-0102 , missing bus connection.
+- Warning:  CBL-0103 , missing bus connection.
+- Warning:  CBL-0104 , missing bus connection.
+- Warning:  CBL-0105 , missing bus connection.
+- Warning:  CBL-0106 , missing bus connection.
+- Warning:  CBL-0107 , missing bus connection.
+- Warning:  CBL-0108 , missing bus connection.
+- Warning:  CBL-0109 , missing bus connection.
+- Warning:  CBL-0110 , missing bus connection.
+- Warning:  CBL-0111 , missing bus connection.
+- Warning:  XLN-0001 , missing bus connection.
+- Warning:  PI-0001 , missing bus connection.
+- Warning:  XF2-0001 , missing bus connection.
+- Warning:  XF2-0034 , missing bus connection.
+- Warning:  XF2-0035 , missing bus connection.
+- Warning:  XF2-0036 , missing bus connection.
+- Warning:  XF2-0037 , missing bus connection.
+- Warning:  XF2-0038 , missing bus connection.
+- Warning:  XF2-0039 , missing bus connection.
+* System: System topology not defined, unable to run Load Flow
+  System: No impedance branch defined in the system
+- Warning:  CBL-0001 , missing bus connection.
+- Warning:  CBL-0088 , missing bus connection.
+- Warning:  CBL-0089 , missing bus connection.
+- Warning:  CBL-0090 , missing bus connection.
+- Warning:  CBL-0091 , missing bus connection.
+- Warning:  CBL-0092 , missing bus connection.
+- Warning:  CBL-0093 , missing bus connection.
+- Warning:  CBL-0094 , missing bus connection.
+- Warning:  CBL-0095 , missing bus connection.
+- Warning:  CBL-0096 , missing bus connection.
+- Warning:  CBL-0097 , missing bus connection.
+- Warning:  CBL-0098 , missing bus connection.
+- Warning:  CBL-0099 , missing bus connection.
+- Warning:  CBL-0100 , missing bus connection.
+- Warning:  CBL-0101 , missing bus connection.
+- Warning:  CBL-0102 , missing bus connection.
+- Warning:  CBL-0103 , missing bus connection.
+- Warning:  CBL-0104 , missing bus connection.
+- Warning:  CBL-0105 , missing bus connection.
+- Warning:  CBL-0106 , missing bus connection.
+- Warning:  CBL-0107 , missing bus connection.
+- Warning:  CBL-0108 , missing bus connection.
+- Warning:  CBL-0109 , missing bus connection.
+- Warning:  CBL-0110 , missing bus connection.
+- Warning:  CBL-0111 , missing bus connection.
+- Warning:  XLN-0001 , missing bus connection.
+- Warning:  PI-0001 , missing bus connection.
+- Warning:  XF2-0001 , missing bus connection.
+- Warning:  XF2-0034 , missing bus connection.
+- Warning:  XF2-0035 , missing bus connection.
+- Warning:  XF2-0036 , missing bus connection.
+- Warning:  XF2-0037 , missing bus connection.
+- Warning:  XF2-0038 , missing bus connection.
+- Warning:  XF2-0039 , missing bus connection.
+  System: System Topology not Defined

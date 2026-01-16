@@ -1,0 +1,549 @@
+
+
+
+
+
+
+                                                                                 
+                                                                                 
+                                                                                 
+
+ Dec 19, 2018     08:04:35
+
+
+ ------------------------------------------------------------------------------
+ ALL INFORMATION PRESENTED IS FOR REVIEW, APPROVAL, INTERPRETATION 
+ AND APPLICATION BY A REGISTERED ENGINEER ONLY
+ SKM DISCLAIMS ANY RESPONSIBILITY AND LIABILITY RESULTING
+ FROM THE USE AND INTERPRETATION OF THIS SOFTWARE.
+ ------------------------------------------------------------------------------
+ SKM POWER*TOOLS FOR WINDOWS
+ DEMAND LOAD ANALYSIS REPORT 
+ COPYRIGHT SKM SYSTEMS ANALYSIS, INC. 1995-2018
+ ------------------------------------------------------------------------------
+
+          *** SOLUTION COMMENTS ***
+          =========================
+
+     LOAD ANALYSIS INCLUDES ALL LOADS.
+Dec 19, 2018     08:04:35                                                     PAGE 2
+                                                                                 
+                                                                                 
+                                                                                 
+
+
+                                 LOAD SUMMARY
+ ******************************************************************************
+
+ LOAD SCHEDULE FOR  ATS E-BUS                           240. VOLTS LINE TO LINE
+ SOURCE OF PWR      SWBD EBUS     
+ ===================================================================================
+ ITEM DESCRIPTION * CONNECTED MAX PH *  DEMAND  MAX PH  *  DESIGN  MAX PH * % 
+                      KVA      AMPS      KVA     AMPS       KVA     AMPS   P F
+ ===================================================================================
+ END USE LOADS
+ BRANCH LOADS
+ ===================================================================================
+ ***  WARNING  ***  DESIGN LOAD IS ZERO KVA
+
+ 
+ LOAD SCHEDULE FOR  ATS L-BUS                           240. VOLTS LINE TO LINE
+ SOURCE OF PWR      ATS N-BUS     
+ ===================================================================================
+ ITEM DESCRIPTION * CONNECTED MAX PH *  DEMAND  MAX PH  *  DESIGN  MAX PH * % 
+                      KVA      AMPS      KVA     AMPS       KVA     AMPS   P F
+ ===================================================================================
+ END USE LOADS
+ BRANCH LOADS
+  E SWBD            353.2    849.7     353.2    849.7     373.0    897.3  87.65 LAG  
+ ===================================================================================
+      TOTALS        353.2    849.7     353.2    849.7     373.0    897.3  87.65 LAG  
+
+ 
+ LOAD SCHEDULE FOR  ATS N-BUS                           240. VOLTS LINE TO LINE
+ SOURCE OF PWR      SWBD          
+ ===================================================================================
+ ITEM DESCRIPTION * CONNECTED MAX PH *  DEMAND  MAX PH  *  DESIGN  MAX PH * % 
+                      KVA      AMPS      KVA     AMPS       KVA     AMPS   P F
+ ===================================================================================
+ END USE LOADS
+ BRANCH LOADS
+  ATS L-BUS         353.2    849.7     353.2    849.7     373.0    897.3  87.65 LAG  
+ ===================================================================================
+      TOTALS        353.2    849.7     353.2    849.7     373.0    897.3  87.65 LAG  
+
+ 
+ LOAD SCHEDULE FOR  CP-A BUS                            240. VOLTS LINE TO LINE
+ SOURCE OF PWR      E SWBD        
+ ===================================================================================
+ ITEM DESCRIPTION * CONNECTED MAX PH *  DEMAND  MAX PH  *  DESIGN  MAX PH * % 
+                      KVA      AMPS      KVA     AMPS       KVA     AMPS   P F
+ ===================================================================================
+ END USE LOADS
+ General Load       137.2    330.0     137.2    330.0     137.2    330.0  90.00 LAG  
+ BRANCH LOADS
+ ===================================================================================
+      TOTALS        137.2    330.0     137.2    330.0     137.2    330.0  90.00 LAG  
+
+
+Dec 19, 2018     08:04:35                                                     PAGE 3
+                                                                                 
+                                                                                 
+                                                                                 
+
+
+                                 LOAD SUMMARY
+ ******************************************************************************
+ 
+ LOAD SCHEDULE FOR  CP-B BUS                            240. VOLTS LINE TO LINE
+ SOURCE OF PWR      E SWBD        
+ ===================================================================================
+ ITEM DESCRIPTION * CONNECTED MAX PH *  DEMAND  MAX PH  *  DESIGN  MAX PH * % 
+                      KVA      AMPS      KVA     AMPS       KVA     AMPS   P F
+ ===================================================================================
+ END USE LOADS
+ General Load       137.2    330.0     137.2    330.0     137.2    330.0  90.00 LAG  
+ BRANCH LOADS
+ ===================================================================================
+      TOTALS        137.2    330.0     137.2    330.0     137.2    330.0  90.00 LAG  
+
+ 
+ LOAD SCHEDULE FOR  CR HVAC BUS                         240. VOLTS LINE TO LINE
+ SOURCE OF PWR      E SWBD        
+ ===================================================================================
+ ITEM DESCRIPTION * CONNECTED MAX PH *  DEMAND  MAX PH  *  DESIGN  MAX PH * % 
+                      KVA      AMPS      KVA     AMPS       KVA     AMPS   P F
+ ===================================================================================
+ END USE LOADS
+ LARGEST KVA MTR     80.0    192.5      80.0    192.5     100.0    240.6  80.00 LAG  
+ BRANCH LOADS
+ ===================================================================================
+      TOTALS         80.0    192.5      80.0    192.5     100.0    240.6  80.00 LAG  
+
+ 
+ LOAD SCHEDULE FOR  E SWBD                              240. VOLTS LINE TO LINE
+ SOURCE OF PWR      ATS L-BUS     
+ ===================================================================================
+ ITEM DESCRIPTION * CONNECTED MAX PH *  DEMAND  MAX PH  *  DESIGN  MAX PH * % 
+                      KVA      AMPS      KVA     AMPS       KVA     AMPS   P F
+ ===================================================================================
+ END USE LOADS
+ BRANCH LOADS
+  CP-A BUS          137.2    330.0     137.2    330.0     137.2    330.0  90.00 LAG  
+  CP-B BUS          137.2    330.0     137.2    330.0     137.2    330.0  90.00 LAG  
+  CR HVAC BUS        80.0    192.5      80.0    192.5     100.0    240.6  80.00 LAG  
+ ===================================================================================
+      TOTALS        353.2    849.7     353.2    849.7     373.0    897.3  87.65 LAG  
+
+ 
+ LOAD SCHEDULE FOR  GEN BUS                             240. VOLTS LINE TO LINE
+ SOURCE OF PWR      SOURCE BUS    
+ ===================================================================================
+ ITEM DESCRIPTION * CONNECTED MAX PH *  DEMAND  MAX PH  *  DESIGN  MAX PH * % 
+                      KVA      AMPS      KVA     AMPS       KVA     AMPS   P F
+ ===================================================================================
+ END USE LOADS
+ BRANCH LOADS
+ ===================================================================================
+ ***  WARNING  ***  DESIGN LOAD IS ZERO KVA
+
+
+Dec 19, 2018     08:04:35                                                     PAGE 4
+                                                                                 
+                                                                                 
+                                                                                 
+
+
+                                 LOAD SUMMARY
+ ******************************************************************************
+ 
+ LOAD SCHEDULE FOR  LP-A BUS                            240. VOLTS LINE TO LINE
+ SOURCE OF PWR      TX-A SEC      
+ ===================================================================================
+ ITEM DESCRIPTION * CONNECTED MAX PH *  DEMAND  MAX PH  *  DESIGN  MAX PH * % 
+                      KVA      AMPS      KVA     AMPS       KVA     AMPS   P F
+ ===================================================================================
+ END USE LOADS
+ Receptacle          16.2     39.0      13.1     31.5      16.4     39.4  90.00 LAG  
+ Office Lighting     20.0     48.0      20.0     48.0      20.0     48.0  95.00 LAG  
+ BRANCH LOADS
+ ===================================================================================
+      TOTALS         36.1     86.8      33.0     79.3      36.2     87.2  92.95 LAG  
+
+ 
+ LOAD SCHEDULE FOR  LP-B BUS                            240. VOLTS LINE TO LINE
+ SOURCE OF PWR      TX-B SEC      
+ ===================================================================================
+ ITEM DESCRIPTION * CONNECTED MAX PH *  DEMAND  MAX PH  *  DESIGN  MAX PH * % 
+                      KVA      AMPS      KVA     AMPS       KVA     AMPS   P F
+ ===================================================================================
+ END USE LOADS
+ Receptacle          37.8     90.9      23.9     57.5      29.9     71.9  90.00 LAG  
+ Office Lighting     46.6    112.0      46.6    112.0      46.6    112.0  95.00 LAG  
+ BRANCH LOADS
+ ===================================================================================
+      TOTALS         84.2    202.5      70.3    169.2      76.3    183.5  93.24 LAG  
+
+ 
+ LOAD SCHEDULE FOR  MCC                                 240. VOLTS LINE TO LINE
+ SOURCE OF PWR      SWBD          
+ ===================================================================================
+ ITEM DESCRIPTION * CONNECTED MAX PH *  DEMAND  MAX PH  *  DESIGN  MAX PH * % 
+                      KVA      AMPS      KVA     AMPS       KVA     AMPS   P F
+ ===================================================================================
+ END USE LOADS
+ LARGEST KVA MTR    334.6    804.8     334.6    804.8     418.2   1006.1  85.00 LAG  
+ BRANCH LOADS
+  PM-1 BUS           51.8    124.6      43.5    104.7      54.4    130.8  85.00 LAG  
+  PM-2 BUS           76.5    184.0      64.2    154.6      80.3    193.2  85.00 LAG  
+  PM-3 BUS           98.8    237.7      86.9    209.2     108.7    261.4  85.00 LAG  
+ ===================================================================================
+      TOTALS        561.6   1351.1     529.3   1273.2     612.9   1474.4  85.00 LAG  
+
+ 
+ LOAD SCHEDULE FOR  PM-1 BUS                            240. VOLTS LINE TO LINE
+ SOURCE OF PWR      MCC           
+ ===================================================================================
+ ITEM DESCRIPTION * CONNECTED MAX PH *  DEMAND  MAX PH  *  DESIGN  MAX PH * % 
+                      KVA      AMPS      KVA     AMPS       KVA     AMPS   P F
+ ===================================================================================
+ END USE LOADS
+ LARGEST KVA MTR     51.8    124.6      43.5    104.7      54.4    130.8  85.00 LAG  
+ BRANCH LOADS
+ ===================================================================================
+      TOTALS         51.8    124.6      43.5    104.7      54.4    130.8  85.00 LAG  
+
+
+Dec 19, 2018     08:04:35                                                     PAGE 5
+                                                                                 
+                                                                                 
+                                                                                 
+
+
+                                 LOAD SUMMARY
+ ******************************************************************************
+ 
+ LOAD SCHEDULE FOR  PM-2 BUS                            240. VOLTS LINE TO LINE
+ SOURCE OF PWR      MCC           
+ ===================================================================================
+ ITEM DESCRIPTION * CONNECTED MAX PH *  DEMAND  MAX PH  *  DESIGN  MAX PH * % 
+                      KVA      AMPS      KVA     AMPS       KVA     AMPS   P F
+ ===================================================================================
+ END USE LOADS
+ LARGEST KVA MTR     76.5    184.0      64.2    154.6      80.3    193.2  85.00 LAG  
+ BRANCH LOADS
+ ===================================================================================
+      TOTALS         76.5    184.0      64.2    154.6      80.3    193.2  85.00 LAG  
+
+ 
+ LOAD SCHEDULE FOR  PM-3 BUS                            240. VOLTS LINE TO LINE
+ SOURCE OF PWR      MCC           
+ ===================================================================================
+ ITEM DESCRIPTION * CONNECTED MAX PH *  DEMAND  MAX PH  *  DESIGN  MAX PH * % 
+                      KVA      AMPS      KVA     AMPS       KVA     AMPS   P F
+ ===================================================================================
+ END USE LOADS
+ LARGEST KVA MTR     98.8    237.7      86.9    209.2     108.7    261.4  85.00 LAG  
+ BRANCH LOADS
+ ===================================================================================
+      TOTALS         98.8    237.7      86.9    209.2     108.7    261.4  85.00 LAG  
+
+ 
+ LOAD SCHEDULE FOR  PP-A BUS                            240. VOLTS LINE TO LINE
+ SOURCE OF PWR      SWBD          
+ ===================================================================================
+ ITEM DESCRIPTION * CONNECTED MAX PH *  DEMAND  MAX PH  *  DESIGN  MAX PH * % 
+                      KVA      AMPS      KVA     AMPS       KVA     AMPS   P F
+ ===================================================================================
+ END USE LOADS
+ General Load       137.2    330.0     137.2    330.0     137.2    330.0  90.00 LAG  
+ BRANCH LOADS
+ ===================================================================================
+      TOTALS        137.2    330.0     137.2    330.0     137.2    330.0  90.00 LAG  
+
+ 
+ LOAD SCHEDULE FOR  PP-B BUS                            240. VOLTS LINE TO LINE
+ SOURCE OF PWR      SWBD          
+ ===================================================================================
+ ITEM DESCRIPTION * CONNECTED MAX PH *  DEMAND  MAX PH  *  DESIGN  MAX PH * % 
+                      KVA      AMPS      KVA     AMPS       KVA     AMPS   P F
+ ===================================================================================
+ END USE LOADS
+ General Load       137.2    330.0     137.2    330.0     137.2    330.0  90.00 LAG  
+ BRANCH LOADS
+ ===================================================================================
+      TOTALS        137.2    330.0     137.2    330.0     137.2    330.0  90.00 LAG  
+
+
+Dec 19, 2018     08:04:35                                                     PAGE 6
+                                                                                 
+                                                                                 
+                                                                                 
+
+
+                                 LOAD SUMMARY
+ ******************************************************************************
+ 
+ LOAD SCHEDULE FOR  SWBD                                240. VOLTS LINE TO LINE
+ SOURCE OF PWR      T-1 SEC       
+ ===================================================================================
+ ITEM DESCRIPTION * CONNECTED MAX PH *  DEMAND  MAX PH  *  DESIGN  MAX PH * % 
+                      KVA      AMPS      KVA     AMPS       KVA     AMPS   P F
+ ===================================================================================
+ END USE LOADS
+ ENERGY AUDIT KVA   100.0    240.6     100.0    240.6     100.0    240.6  80.00 LAG  
+ BRANCH LOADS
+  MCC               561.6   1351.1     529.3   1273.2     612.9   1474.4  85.00 LAG  
+  PP-A BUS          137.2    330.0     137.2    330.0     137.2    330.0  90.00 LAG  
+  PP-B BUS          137.2    330.0     137.2    330.0     137.2    330.0  90.00 LAG  
+  TX-A PRI           36.1     86.8      33.0     79.3      36.2     87.2  92.95 LAG  
+  TX-B PRI           84.2    202.5      70.3    169.2      76.3    183.5  93.24 LAG  
+  ATS N-BUS         353.2    849.7     353.2    849.7     373.0    897.3  87.65 LAG  
+ ===================================================================================
+      TOTALS       1406.4   3383.3    1352.1   3252.7    1443.7   3472.9  87.14 LAG  
+
+ 
+ LOAD SCHEDULE FOR  SWBD EBUS                           240. VOLTS LINE TO LINE
+ SOURCE OF PWR      GEN BUS       
+ ===================================================================================
+ ITEM DESCRIPTION * CONNECTED MAX PH *  DEMAND  MAX PH  *  DESIGN  MAX PH * % 
+                      KVA      AMPS      KVA     AMPS       KVA     AMPS   P F
+ ===================================================================================
+ END USE LOADS
+ BRANCH LOADS
+ ===================================================================================
+ ***  WARNING  ***  DESIGN LOAD IS ZERO KVA
+
+ 
+ LOAD SCHEDULE FOR  T-1 PRI                             480. VOLTS LINE TO LINE
+ SOURCE OF PWR      SOURCE BUS    
+ ===================================================================================
+ ITEM DESCRIPTION * CONNECTED MAX PH *  DEMAND  MAX PH  *  DESIGN  MAX PH * % 
+                      KVA      AMPS      KVA     AMPS       KVA     AMPS   P F
+ ===================================================================================
+ END USE LOADS
+ BRANCH LOADS
+  T-1 SEC          1406.4   1691.7    1352.2   1626.4    1443.7   1736.5  87.16 LAG  
+ ===================================================================================
+      TOTALS       1406.4   1691.7    1352.2   1626.4    1443.7   1736.5  87.16 LAG  
+
+ 
+ LOAD SCHEDULE FOR  T-1 SEC                             240. VOLTS LINE TO LINE
+ SOURCE OF PWR      T-1 PRI       
+ ===================================================================================
+ ITEM DESCRIPTION * CONNECTED MAX PH *  DEMAND  MAX PH  *  DESIGN  MAX PH * % 
+                      KVA      AMPS      KVA     AMPS       KVA     AMPS   P F
+ ===================================================================================
+ END USE LOADS
+ BRANCH LOADS
+  SWBD             1406.4   3383.3    1352.1   3252.7    1443.7   3472.9  87.14 LAG  
+ ===================================================================================
+      TOTALS       1406.4   3383.3    1352.2   3252.8    1443.7   3473.0  87.16 LAG  
+
+
+Dec 19, 2018     08:04:35                                                     PAGE 7
+                                                                                 
+                                                                                 
+                                                                                 
+
+
+                                 LOAD SUMMARY
+ ******************************************************************************
+ 
+ LOAD SCHEDULE FOR  TX-A PRI                            240. VOLTS LINE TO LINE
+ SOURCE OF PWR      SWBD          
+ ===================================================================================
+ ITEM DESCRIPTION * CONNECTED MAX PH *  DEMAND  MAX PH  *  DESIGN  MAX PH * % 
+                      KVA      AMPS      KVA     AMPS       KVA     AMPS   P F
+ ===================================================================================
+ END USE LOADS
+ BRANCH LOADS
+  TX-A SEC           36.1     86.8      33.0     79.3      36.2     87.2  92.95 LAG  
+ ===================================================================================
+      TOTALS         36.1     86.8      33.0     79.3      36.2     87.2  92.95 LAG  
+
+ 
+ LOAD SCHEDULE FOR  TX-A SEC                            240. VOLTS LINE TO LINE
+ SOURCE OF PWR      TX-A PRI      
+ ===================================================================================
+ ITEM DESCRIPTION * CONNECTED MAX PH *  DEMAND  MAX PH  *  DESIGN  MAX PH * % 
+                      KVA      AMPS      KVA     AMPS       KVA     AMPS   P F
+ ===================================================================================
+ END USE LOADS
+ BRANCH LOADS
+  LP-A BUS           36.1     86.8      33.0     79.3      36.2     87.2  92.95 LAG  
+ ===================================================================================
+      TOTALS         36.1     86.8      33.0     79.3      36.2     87.2  92.95 LAG  
+
+ 
+ LOAD SCHEDULE FOR  TX-B PRI                            240. VOLTS LINE TO LINE
+ SOURCE OF PWR      SWBD          
+ ===================================================================================
+ ITEM DESCRIPTION * CONNECTED MAX PH *  DEMAND  MAX PH  *  DESIGN  MAX PH * % 
+                      KVA      AMPS      KVA     AMPS       KVA     AMPS   P F
+ ===================================================================================
+ END USE LOADS
+ BRANCH LOADS
+  TX-B SEC           84.2    202.5      70.3    169.2      76.3    183.5  93.24 LAG  
+ ===================================================================================
+      TOTALS         84.2    202.5      70.3    169.2      76.3    183.5  93.24 LAG  
+
+ 
+ LOAD SCHEDULE FOR  TX-B SEC                            240. VOLTS LINE TO LINE
+ SOURCE OF PWR      TX-B PRI      
+ ===================================================================================
+ ITEM DESCRIPTION * CONNECTED MAX PH *  DEMAND  MAX PH  *  DESIGN  MAX PH * % 
+                      KVA      AMPS      KVA     AMPS       KVA     AMPS   P F
+ ===================================================================================
+ END USE LOADS
+ BRANCH LOADS
+  LP-B BUS           84.2    202.5      70.3    169.2      76.3    183.5  93.24 LAG  
+ ===================================================================================
+      TOTALS         84.2    202.5      70.3    169.2      76.3    183.5  93.24 LAG  
+
+
+Dec 19, 2018     08:04:35                                                     PAGE 8
+                                                                                 
+                                                                                 
+                                                                                 
+
+
+                                 LOAD SUMMARY
+ ******************************************************************************
+ 
+
+
+Dec 19, 2018     08:04:35                                                     PAGE 9
+                                                                                 
+                                                                                 
+                                                                                 
+
+                              SOURCE LOAD SUMMARY
+ ******************************************************************************
+ ==============================================================================
+ LOAD DESCRIPTION   UNITS    CONNECTED    DEMAND     DESIGN       POWER FACTOR 
+ TYPE                          LOAD        LOAD       LOAD           %
+ ==============================================================================
+ SOURCE NAME: UTILITY
+ ==============================================================================
+ LARGEST KVA MTR     KW          284.4      284.4      355.5
+                     KVAR        176.2      176.2      220.3
+                     KVA         334.6      334.6      418.2      85.00 LAGGING
+
+ ENERGY AUDIT KVA    KW           80.0       80.0       80.0
+                     KVAR         60.0       60.0       60.0
+                     KVA         100.0      100.0      100.0      80.00 LAGGING
+
+ General Load        KW          493.8      493.8      493.8
+                     KVAR        239.2      239.2      239.2
+                     KVA         548.7      548.7      548.7      90.00 LAGGING
+
+ Receptacle          KW           48.6       28.8       36.0
+                     KVAR         23.5       13.9       17.4
+                     KVA          54.0       32.0       40.0      90.00 LAGGING
+
+ Office Lighting     KW           63.2       63.2       63.2
+                     KVAR         20.8       20.8       20.8
+                     KVA          66.5       66.5       66.5      95.00 LAGGING
+
+ KVA TYPE MTR        KW          257.0      229.9      229.9
+                     KVAR        167.6      149.9      149.9
+                     KVA         306.8      274.5      274.5      83.76 LAGGING
+
+ ------------------------------------------------------------------------------
+ TOTAL LOADS         KW         1227.0     1180.1     1258.4
+                     KVAR        687.4      660.1      707.6
+                     KVA        1406.4     1352.2     1443.7
+                     % PF         87.2       87.3       87.2
+                               LAGGING    LAGGING    LAGGING
+
+ SOURCE NAME: GENERATOR
+ ==============================================================================
+ ------------------------------------------------------------------------------
+ TOTAL LOADS         KW            0.0        0.0        0.0
+                     KVAR          0.0        0.0        0.0
+                     KVA           0.0        0.0        0.0
+                     % PF          0.0        0.0        0.0
+                               LAGGING    LAGGING    LAGGING
+
+Dec 19, 2018     08:04:35                                                    PAGE 10
+                                                                                 
+                                                                                 
+                                                                                 
+
+                        TOTAL SOURCE LOAD SUMMARY
+ ******************************************************************************
+ ==============================================================================
+ LOAD DESCRIPTION   UNITS    CONNECTED    DEMAND     DESIGN       POWER FACTOR 
+ TYPE                          LOAD        LOAD       LOAD           %
+ ==============================================================================
+ ENERGY AUDIT KVA    KW           80.0       80.0       80.0
+                     KVAR         60.0       60.0       60.0
+                     KVA         100.0      100.0      100.0      80.00 LAGGING
+
+ LARGEST KVA MTR     KW          284.4      284.4      355.5
+                     KVAR        176.2      176.2      220.3
+                     KVA         334.6      334.6      418.2      85.00 LAGGING
+
+ KVA TYPE MTR        KW          257.0      229.9      229.9
+                     KVAR        167.6      149.9      149.9
+                     KVA         306.8      274.5      274.5      83.76 LAGGING
+
+ General Load        KW          493.8      493.8      493.8
+                     KVAR        239.2      239.2      239.2
+                     KVA         548.7      548.7      548.7      90.00 LAGGING
+
+ Office Lighting     KW           63.2       63.2       63.2
+                     KVAR         20.8       20.8       20.8
+                     KVA          66.5       66.5       66.5      95.00 LAGGING
+
+ Receptacle          KW           48.6       28.8       36.0
+                     KVAR         23.5       13.9       17.4
+                     KVA          54.0       32.0       40.0      90.00 LAGGING
+
+ ------------------------------------------------------------------------------
+ TOTAL LOADS         KW         1227.0     1180.1     1258.4
+                     KVAR        687.4      660.1      707.6
+                     KVA        1406.4     1352.2     1443.7
+                     % PF         87.2       87.3       87.2
+                               LAGGING    LAGGING    LAGGING
+
+Dec 19, 2018     08:04:35                                                    PAGE 11
+                                                                                 
+                                                                                 
+                                                                                 
+
+
+
+
+ LOAD DEMAND TABLE
+ ==============================================================================
+ LOAD DESCRIPTION  LOAD   FIRST DEMAND SECOND DEMAND THIRD DEMAND        DESIGN
+                   TYPE     KVA   %       KVA   %      KVA   %            FACT
+ ==============================================================================
+ GEN                 K      100 100       ALL  50       ALL 100            1.00
+ LTS                 K      ALL 100       ALL 100       ALL 100            1.25
+ REC                 Z       10 100       ALL  50       ALL 100            1.00
+ OFF EQ              K      ALL 100       ALL 100       ALL 100            1.00
+ HEAT                Z      ALL 100       ALL 100       ALL 100            1.25
+ CAP                 Z      ALL 100       ALL 100       ALL 100            1.35
+ SPARE               K      ALL 100       ALL 100       ALL 100            1.00
+ GENERAL LOADS       K      100 100       ALL  50       ALL 100            1.00
+ LIGHTING            K      ALL 100       ALL 100       ALL 100            1.25
+ RECEPTACLES         Z       10 100       ALL  50       ALL 100            1.00
+ OFFICE EQUIPMENT    K      ALL 100       ALL 100       ALL 100            1.00
+ HEATING             Z      ALL 100       ALL 100       ALL 100            1.25
+ CAPACITORS          Z      ALL 100       ALL 100       ALL 100            1.35
+ Receptacle          K       10 100       ALL  50       ALL 100            1.25
+ SPARE               K      ALL 100       ALL 100       ALL 100            1.00
+ SPARE               K      ALL 100       ALL 100       ALL 100            1.00
+ SPARE               K      ALL 100       ALL 100       ALL 100            1.00
+ SPARE               K      ALL 100       ALL 100       ALL 100            1.00
+ SPARE               K      ALL 100       ALL 100       ALL 100            1.00
+ SPARE               K      ALL 100       ALL 100       ALL 100            1.00
+
+
+ NOTES:
+     1) LARGEST MOTOR CIRCUIT IDENTIFIED AND USED TO CALCULATE DESIGN LOAD BASED ON NEC ART 430.
+     2) MULTI-LEVEL DEMAND AND DESIGN FACTORS APPLIED AT EACH LOAD BUS.
+     3) LOAD TOTALS CALCULATED USING COMPLEX ADDITION BASED ON POWER FACTOR.

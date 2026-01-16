@@ -1,0 +1,373 @@
+
+
+
+
+
+
+ 
+ 
+ 
+ Dec 19, 2018     08:04:36
+
+
+ ------------------------------------------------------------------------------
+ ALL INFORMATION PRESENTED IS FOR REVIEW, APPROVAL
+ INTERPRETATION AND APPLICATION BY A REGISTERED ENGINEER ONLY
+ SKM DISCLAIMS ANY RESPONSIBILITY AND LIABILITY RESULTING
+ FROM THE USE AND INTERPRETATION OF THIS SOFTWARE.
+ ------------------------------------------------------------------------------
+ SKM POWER*TOOLS FOR WINDOWS
+ LOAD FLOW AND VOLTAGE DROP ANALYSIS REPORT
+ COPYRIGHT SKM SYSTEMS ANALYSIS, INC. 1995-2018
+ ------------------------------------------------------------------------------
+
+
+
+Dec 19, 2018     08:04:36                                                     PAGE 2
+ 
+ 
+ 
+
+
+
+           *** SOLUTION COMMENTS ***
+           =========================
+
+      SOLUTION PARAMETERS
+
+      BRANCH VOLTAGE CRITERIA                   :  3.00 %
+      BUS VOLTAGE CRITERIA                      :  5.00 %
+
+      UTILITY IMPEDANCE                         : YES
+      TRANSFORMER PHASE SHIFT                   : NO 
+      LTC TRANSFORMER                           : NO 
+      CALCULATION NETHOD                        : Newton Method
+      SOLUTION METHOD                           : EXACT        
+      ALL PU VALUES ARE EXPRESSED ON A 100 MVA BASE
+      LOAD FLOW IS BASED ON CALCULATED DEMAND LOAD RESULTS 
+      FROM THE DEMAND LOAD ANALYSIS STUDY.
+      LOAD ANALYSIS INCLUDES ALL LOADS.
+      <<PERCENT VOLTAGE DROPS ARE BASED ON NOMINAL DESIGN VOLTAGES>>
+
+
+
+        SWING GENERATORS
+ SOURCE NAME       VOLTAGE  ANGLE
+ ================================
+ UTILITY         1.000    0.00  
+ GENERATOR       1.000    0.00  
+
+
+                          PV GENERATORS
+ SOURCE NAME       VOLTAGE   kW     kVARMIN  kVARMAX  PARTICIPATION
+ ==================================================================
+
+
+         PQ GENERATORS          
+ SOURCE NAME         kW     kVAR
+ ===============================
+
+
+
+ BUS VOLTAGE CONVERGENCY CRITERIA:   0.00001000  PU
+
+ LARGEST BUS VOLTAGE MISMATCH LP-B BUS       -0.14237376  PU
+ LARGEST BUS VOLTAGE MISMATCH LP-B BUS       -0.00279711  PU
+ LARGEST BUS VOLTAGE MISMATCH LP-B BUS       -0.00000173  PU
+
+
+
+Dec 19, 2018     08:04:36                                                     PAGE 3
+ 
+ 
+ 
+
+
+
+
+ BALANCED VOLTAGE DROP AND LOAD FLOW ANALYSIS (SWING GENERATORS)
+ ***********************************************************************************
+ SOURCE          VOLTAGE  ANGLE        KW       KVAR      VD%  (UTILITY IMPEDANCE)
+
+ UTILITY         1.000    0.00     1229.04    768.85     1.61     0.42611  +j   1.36354 
+ GENERATOR       1.000    0.00       -0.00     -0.00     0.00     0.83333  +j  16.66667 
+
+
+
+Dec 19, 2018     08:04:36                                                     PAGE 4
+ 
+ 
+ 
+
+ BALANCED VOLTAGE DROP AND LOAD FLOW ANALYSIS (PV GENERATOR SCHEDULE REPORT)
+ ***********************************************************************************
+                          ---VOLTAGE---     -KVAR LIMITS-         ---ACTUAL----
+ PV SOURCE NAME           SCHED. ACTUAL     MIN       MAX         KW       KVAR
+
+
+
+ BALANCED VOLTAGE DROP AND LOAD FLOW ANALYSIS (PQ GENERATOR REPORT)
+ ***********************************************************************************
+ SOURCE          VOLTAGE  ANGLE        KW       KVAR      VD%  
+
+
+
+
+
+Dec 19, 2018     08:04:36                                                     PAGE 5
+ 
+ 
+ 
+
+                 BALANCED VOLTAGE DROP AND LOAD FLOW ANALYSIS 
+ ************************************************************************************************
+ VOLTAGE EFFECT ON LOADS MODELED
+ VOLTAGE DROP CRITERIA: BRANCH =  3.00%   BUS =  5.00%
+
+
+ ==== BUS: CP-A BUS       DESIGN VOLTS:      240 BUS VOLTS:      224 %VD:  6.79 $ Freq.: 60.000
+ ======================== PU BUS VOLTAGE:  0.932 ANGLE:  -3.7  DEGREES
+
+  LOAD FROM: E SWBD         CP-A FDR       FEEDER AMPS:   354.0 VOLTAGE DROP:      1.  %VD:  0.61
+  PROJECTED POWER FLOW:    123.5  KW     59.8  KVAR    137.2  KVA     0.90  LAGGING
+  LOSSES THRU FEEDER:        0.8  KW      0.5  KVAR      0.9  KVA
+
+  BRANCH DIVERSITY LOAD:   123.5  KW     59.8  KVAR
+
+ ==== BUS: CP-B BUS       DESIGN VOLTS:      240 BUS VOLTS:      223 %VD:  6.91 $ Freq.: 60.000
+ ======================== PU BUS VOLTAGE:  0.931 ANGLE:  -3.7  DEGREES
+
+  LOAD FROM: E SWBD         CP-B FDR       FEEDER AMPS:   354.5 VOLTAGE DROP:      2.  %VD:  0.73
+  PROJECTED POWER FLOW:    123.5  KW     59.8  KVAR    137.2  KVA     0.90  LAGGING
+  LOSSES THRU FEEDER:        0.9  KW      0.6  KVAR      1.1  KVA
+
+  BRANCH DIVERSITY LOAD:   123.5  KW     59.8  KVAR
+
+ ==== BUS: E SWBD         DESIGN VOLTS:      240 BUS VOLTS:      225 %VD:  6.18 $ Freq.: 60.000
+ ======================== PU BUS VOLTAGE:  0.938 ANGLE:  -3.6  DEGREES
+
+  LOAD   TO: CP-A BUS       CP-A FDR       FEEDER AMPS:   354.0 VOLTAGE DROP:      1.  %VD:  0.61
+  PROJECTED POWER FLOW:    124.2  KW     60.3  KVAR    138.1  KVA     0.90  LAGGING
+  LOSSES THRU FEEDER:        0.8  KW      0.5  KVAR      0.9  KVA
+
+  LOAD   TO: CP-B BUS       CP-B FDR       FEEDER AMPS:   354.5 VOLTAGE DROP:      2.  %VD:  0.73
+  PROJECTED POWER FLOW:    124.4  KW     60.4  KVAR    138.3  KVA     0.90  LAGGING
+  LOSSES THRU FEEDER:        0.9  KW      0.6  KVAR      1.1  KVA
+
+  LOAD   TO: CR HVAC BUS    CR HVAC FDR    FEEDER AMPS:   207.3 VOLTAGE DROP:      2.  %VD:  0.97
+  PROJECTED POWER FLOW:     64.8  KW     48.3  KVAR     80.8  KVA     0.80  LAGGING
+  LOSSES THRU FEEDER:        0.8  KW      0.3  KVAR      0.9  KVA
+
+  LOAD FROM: ATS L-BUS      CSWBD FDR      FEEDER AMPS:   913.0 VOLTAGE DROP:      3.  %VD:  1.24
+  PROJECTED POWER FLOW:    313.4  KW    169.0  KVAR    356.1  KVA     0.88  LAGGING
+  LOSSES THRU FEEDER:        3.2  KW      4.1  KVAR      5.2  KVA
+
+
+ ==== BUS: LP-A BUS       DESIGN VOLTS:      240 BUS VOLTS:      216 %VD: 10.13 $ Freq.: 60.000
+ ======================== PU BUS VOLTAGE:  0.899 ANGLE:  -4.9  DEGREES
+
+
+
+
+
+Dec 19, 2018     08:04:36                                                     PAGE 6
+ 
+ 
+ 
+
+                 BALANCED VOLTAGE DROP AND LOAD FLOW ANALYSIS 
+ ************************************************************************************************
+ VOLTAGE EFFECT ON LOADS MODELED
+ VOLTAGE DROP CRITERIA: BRANCH =  3.00%   BUS =  5.00%
+
+
+  LOAD FROM: TX-A SEC       LPA FDR        FEEDER AMPS:    88.3 VOLTAGE DROP:      0.  %VD:  0.04
+  PROJECTED POWER FLOW:     30.7  KW     11.9  KVAR     33.0  KVA     0.93  LAGGING
+  LOSSES THRU FEEDER:        0.0  KW      0.0  KVAR      0.0  KVA
+
+  BRANCH DIVERSITY LOAD:    30.7  KW     11.9  KVAR
+
+ ==== BUS: LP-B BUS       DESIGN VOLTS:      240 BUS VOLTS:      206 %VD: 14.26 $ Freq.: 60.000
+ ======================== PU BUS VOLTAGE:  0.857 ANGLE:  -4.4  DEGREES
+
+  LOAD FROM: TX-B SEC       LP-B FDR       FEEDER AMPS:   197.3 VOLTAGE DROP:      0.  %VD:  0.10
+  PROJECTED POWER FLOW:     65.7  KW     25.0  KVAR     70.3  KVA     0.93  LAGGING
+  LOSSES THRU FEEDER:        0.1  KW      0.1  KVAR      0.1  KVA
+
+  BRANCH DIVERSITY LOAD:    65.7  KW     25.0  KVAR
+
+ ==== BUS: MCC            DESIGN VOLTS:      240 BUS VOLTS:      222 %VD:  7.46 $ Freq.: 60.000
+ ======================== PU BUS VOLTAGE:  0.925 ANGLE:  -3.9  DEGREES
+
+  LOAD   TO: PM-1 BUS       PM-1 FDR       FEEDER AMPS:   122.0 VOLTAGE DROP:     16.  %VD:  6.77$
+  PROJECTED POWER FLOW:     40.6  KW     23.6  KVAR     46.9  KVA     0.86  LAGGING
+  LOSSES THRU FEEDER:        3.6  KW      0.7  KVAR      3.7  KVA
+
+  LOAD   TO: PM-2 BUS       PM-2 FDR       FEEDER AMPS:   172.8 VOLTAGE DROP:      7.  %VD:  3.11$
+  PROJECTED POWER FLOW:     56.8  KW     34.6  KVAR     66.5  KVA     0.85  LAGGING
+  LOSSES THRU FEEDER:        2.2  KW      0.8  KVAR      2.3  KVA
+
+  LOAD   TO: PM-3 BUS       PM-3 FDR       FEEDER AMPS:   243.2 VOLTAGE DROP:     16.  %VD:  6.55$
+  PROJECTED POWER FLOW:     79.8  KW     48.9  KVAR     93.6  KVA     0.85  LAGGING
+  LOSSES THRU FEEDER:        5.9  KW      3.1  KVAR      6.6  KVA
+
+  LOAD FROM: SWBD           MCC FDR        FEEDER AMPS:  1407.7 VOLTAGE DROP:      6.  %VD:  2.58
+  PROJECTED POWER FLOW:    461.5  KW    283.4  KVAR    541.5  KVA     0.85  LAGGING
+  LOSSES THRU FEEDER:        9.8  KW     12.8  KVAR     16.1  KVA
+
+  BRANCH DIVERSITY LOAD:   284.4  KW    176.2  KVAR
+
+ ==== BUS: PP-A BUS       DESIGN VOLTS:      240 BUS VOLTS:      228 %VD:  5.12 $ Freq.: 60.000
+ ======================== PU BUS VOLTAGE:  0.949 ANGLE:  -3.3  DEGREES
+
+
+
+
+
+Dec 19, 2018     08:04:36                                                     PAGE 7
+ 
+ 
+ 
+
+                 BALANCED VOLTAGE DROP AND LOAD FLOW ANALYSIS 
+ ************************************************************************************************
+ VOLTAGE EFFECT ON LOADS MODELED
+ VOLTAGE DROP CRITERIA: BRANCH =  3.00%   BUS =  5.00%
+
+
+  LOAD FROM: SWBD           PP-A FDR       FEEDER AMPS:   347.8 VOLTAGE DROP:      1.  %VD:  0.24
+  PROJECTED POWER FLOW:    123.5  KW     59.8  KVAR    137.2  KVA     0.90  LAGGING
+  LOSSES THRU FEEDER:        0.3  KW      0.2  KVAR      0.3  KVA
+
+  BRANCH DIVERSITY LOAD:   123.5  KW     59.8  KVAR
+
+ ==== BUS: PP-B BUS       DESIGN VOLTS:      240 BUS VOLTS:      222 %VD:  7.64 $ Freq.: 60.000
+ ======================== PU BUS VOLTAGE:  0.924 ANGLE:  -3.5  DEGREES
+
+  LOAD FROM: SWBD           PP-B FDR       FEEDER AMPS:   357.3 VOLTAGE DROP:      7.  %VD:  2.76
+  PROJECTED POWER FLOW:    123.5  KW     59.8  KVAR    137.2  KVA     0.90  LAGGING
+  LOSSES THRU FEEDER:        3.5  KW      2.2  KVAR      4.1  KVA
+
+  BRANCH DIVERSITY LOAD:   123.5  KW     59.8  KVAR
+
+ ==== BUS: SWBD           DESIGN VOLTS:      240 BUS VOLTS:      228 %VD:  4.88  Freq.: 60.000
+ ======================== PU BUS VOLTAGE:  0.951 ANGLE:  -3.3  DEGREES
+
+  LOAD FROM: T-1 SEC        SWBD FDR       FEEDER AMPS:  3544.3 VOLTAGE DROP:      0.  %VD:  0.08
+  PROJECTED POWER FLOW:   1218.8  KW    691.9  KVAR   1401.5  KVA     0.87  LAGGING
+  LOSSES THRU FEEDER:        1.0  KW      0.6  KVAR      1.2  KVA
+
+  LOAD   TO: MCC            MCC FDR        FEEDER AMPS:  1407.7 VOLTAGE DROP:      6.  %VD:  2.58
+  PROJECTED POWER FLOW:    471.3  KW    296.1  KVAR    556.6  KVA     0.85  LAGGING
+  LOSSES THRU FEEDER:        9.8  KW     12.8  KVAR     16.1  KVA
+
+  LOAD   TO: PP-A BUS       PP-A FDR       FEEDER AMPS:   347.8 VOLTAGE DROP:      1.  %VD:  0.24
+  PROJECTED POWER FLOW:    123.8  KW     60.0  KVAR    137.5  KVA     0.90  LAGGING
+  LOSSES THRU FEEDER:        0.3  KW      0.2  KVAR      0.3  KVA
+
+  LOAD   TO: PP-B BUS       PP-B FDR       FEEDER AMPS:   357.3 VOLTAGE DROP:      7.  %VD:  2.76
+  PROJECTED POWER FLOW:    126.9  KW     62.0  KVAR    141.3  KVA     0.90  LAGGING
+  LOSSES THRU FEEDER:        3.5  KW      2.2  KVAR      4.1  KVA
+
+  LOAD   TO: TX-A PRI       FDR-TX-A       FEEDER AMPS:    88.3 VOLTAGE DROP:      6.  %VD:  2.66
+  PROJECTED POWER FLOW:     32.2  KW     13.6  KVAR     34.9  KVA     0.92  LAGGING
+  LOSSES THRU FEEDER:        0.9  KW      0.3  KVAR      1.0  KVA
+
+
+
+
+
+Dec 19, 2018     08:04:36                                                     PAGE 8
+ 
+ 
+ 
+
+                 BALANCED VOLTAGE DROP AND LOAD FLOW ANALYSIS 
+ ************************************************************************************************
+ VOLTAGE EFFECT ON LOADS MODELED
+ VOLTAGE DROP CRITERIA: BRANCH =  3.00%   BUS =  5.00%
+
+
+  LOAD   TO: TX-B PRI       FDR-TX-B       FEEDER AMPS:   197.3 VOLTAGE DROP:     14.  %VD:  5.96$
+  PROJECTED POWER FLOW:     72.4  KW     29.1  KVAR     78.0  KVA     0.93  LAGGING
+  LOSSES THRU FEEDER:        4.7  KW      1.4  KVAR      4.9  KVA
+
+  LOAD   TO: ATS N-BUS      ATS NDFR       FEEDER AMPS:   913.0 VOLTAGE DROP:      0.  %VD:  0.06
+  PROJECTED POWER FLOW:    316.7  KW    173.3  KVAR    361.0  KVA     0.88  LAGGING
+  LOSSES THRU FEEDER:        0.2  KW      0.2  KVAR      0.3  KVA
+
+  BRANCH DIVERSITY LOAD:    75.5  KW     57.8  KVAR
+
+ ==== BUS: SWBD EBUS      DESIGN VOLTS:      240 BUS VOLTS:        0 %VD:  0.00  Freq.: 60.000
+ ======================== PU BUS VOLTAGE:  0.000 ANGLE:   0.0  DEGREES
+
+ **** NO LOAD SPECIFIED ****
+
+ ==== BUS: T-1 PRI        DESIGN VOLTS:      480 BUS VOLTS:      472 %VD:  1.61  Freq.: 60.000
+ ======================== PU BUS VOLTAGE:  0.984 ANGLE:  -0.8  DEGREES
+              *** SWING GENERATOR:UTILITY         1229.04  KW   768.85  KVAR
+
+  LOAD   TO: T-1 SEC        T-1            TRANSF AMPS:  1772.2 VOLTAGE DROP:     15.  %VD:  3.19$
+  PROJECTED POWER FLOW:   1229.0  KW    768.8  KVAR   1449.7  KVA     0.85  LAGGING
+  LOSSES THRU TRANSF:        8.8  KW     77.0  KVAR     77.5  KVA
+
+
+
+
+
+Dec 19, 2018     08:04:36                                                     PAGE 9
+ 
+ 
+ 
+
+           BALANCED VOLTAGE DROP AND LOAD FLOW BUS DATA SUMMARY 
+ ***********************************************************************
+   BUS NAME      BASE VOLT PU VOLT      BUS NAME      BASE VOLT PU VOLT
+   CP-A BUS           240.  0.9321      CP-B BUS           240.  0.9309
+   E SWBD             240.  0.9382      LP-A BUS           240.  0.8987
+   LP-B BUS           240.  0.8574      MCC                240.  0.9254
+   PP-A BUS           240.  0.9488      PP-B BUS           240.  0.9236
+   SWBD               240.  0.9512      SWBD EBUS          240.  0.0000
+   T-1 PRI            480.  0.9839
+
+
+
+Dec 19, 2018     08:04:36                                                    PAGE 10
+ 
+ 
+ 
+
+                  BALANCED VOLTAGE DROP AND LOAD FLOW BRANCH DATA SUMMARY
+ ***************************************************************************************
+ BRANCH NAME    FROM NAME      TO NAME        TYPE     VD%     AMPS      KVA  RATING%
+ ATS            ATS E-BUS      ATS N-BUS      FDR     0.00   912.99   360.78   UNKOWN
+ ATS EFDR       SWBD EBUS      ATS E-BUS      FDR     0.00     0.00     0.00     0.00
+ ATS NDFR       SWBD           ATS N-BUS      FDR     0.06   912.99   361.01    98.17
+ CP-A FDR       E SWBD         CP-A BUS       FDR     0.61   354.04   138.07    88.51
+ CP-B FDR       E SWBD         CP-B BUS       FDR     0.73   354.51   138.25    88.63
+ CR HVAC FDR    E SWBD         CR HVAC BUS    FDR     0.97   207.28    80.84   159.45
+ CSWBD FDR      ATS L-BUS      E SWBD         FDR     1.24   912.99   360.78    98.17
+ FDR-TX-A       SWBD           TX-A PRI       FDR     2.66    88.29    34.91    76.78
+ FDR-TX-B       SWBD           TX-B PRI       FDR     5.96   197.30    78.02   171.57
+ LPA FDR        TX-A SEC       LP-A BUS       FDR     0.04    88.29    33.00    34.62
+ LP-B FDR       TX-B SEC       LP-B BUS       FDR     0.10   197.30    70.40    77.37
+ MCC FDR        SWBD           MCC            FDR     2.58  1407.70   556.63   113.52
+ PM-1 FDR       MCC            PM-1 BUS       FDR     6.77   122.02    46.94   143.55
+ PM-2 FDR       MCC            PM-2 BUS       FDR     3.11   172.81    66.48   132.93
+ PM-3 FDR       MCC            PM-3 BUS       FDR     6.55   243.22    93.57   138.98
+ PP-A FDR       SWBD           PP-A BUS       FDR     0.24   347.79   137.52    86.95
+ PP-B FDR       SWBD           PP-B BUS       FDR     2.76   357.28   141.28    89.32
+ SWBD FDR       T-1 SEC        SWBD           FDR     0.08  3544.31  1402.67   141.77
+ T-1            T-1 PRI        T-1 SEC        TX2     3.19  1772.21  1449.71    92.09
+ TX-A           TX-A PRI       TX-A SEC       TX2     2.55    88.29    33.94    81.56
+ TX-B           TX-B PRI       TX-B SEC       TX2     3.33   197.30    73.13   109.35
+
+
+ NOTE: FDR RATING% = % AMPS RATING BASED ON LIBRARY FLA OR BRANCH INPUT FLA
+
+
+ *** T O T A L   S Y S T E M   L O S S E S *** 
+             49. KW      109. KVAR
+
+ ***WARNING*** STUDY CONTAINS 13 VOLTAGE CRITERIA VIOLATIONS
+   VIOLATIONS DENOTED BY  ($) AT BUS AND BRANCH %VD LOCATIONS
