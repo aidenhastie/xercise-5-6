@@ -1,0 +1,140 @@
+################################################################################
+###
+### Database validation report
+### Project: C:\PTW32\projects\SKM_Class_102_Projects\AF_EX_8
+### Report for scenario 'Base Project' created: Fri Dec 02 08:12:54 2016
+###
+################################################################################
+
+
+-- Component(Tie Breaker   ) Id: 23    Type: PIE EQUIVALENT           ------
+ODPhyConnect1            connects to (LV SWB A      )
+ODPhyConnect2            connects to (LV SWB B      )
+ODPhyConnect3            connects to (--------------)
+ODBus1                   connects to (LV SWB A      )
+ODBus2                   connects to (LV SWB B      )
+ODBus3                   connects to (--------------)
+
+-- Component(R1-B          ) Id: 22    Type: PROTECTION               ------
+  ODPhyConnect1            connects to (MV-SWGR       )
+  ODPhyConnect2            connects to (TX 1B         )
+
+-- Component(M1B           ) Id: 21    Type: INDUCTION MOTOR          ------
+  ODPhyConnect1            connects to (BM1B          )
+  ODBus1                   connects to (MCC 1B        )
+  ODSchedule               connects to (--------------)
+
+-- Component(BM1B          ) Id: 20    Type: PROTECTION               ------
+  ODPhyConnect1            connects to (MCC 1B        )
+  ODPhyConnect2            connects to (M1B           )
+
+-- Component(C1-B          ) Id: 19    Type: CABLE                    ------
+  ODPhyConnect1            connects to (LVB 1B        )
+  ODPhyConnect2            connects to (MCC 1B        )
+ ODPhyConnect3            connects to (--------------)
+ ODBus1                   connects to (LV SWB B      )
+ ODBus2                   connects to (MCC 1B        )
+ ODBus3                   connects to (--------------)
+
+-- Component(LVB 1B        ) Id: 18    Type: PROTECTION               ------
+  ODPhyConnect1            connects to (LV SWB B      )
+ ODPhyConnect2            connects to (C1-B          )
+
+-- Component(TX 1B         ) Id: 17    Type: 2 WINDING TRANSFORMER    ------
+  ODPhyConnect1            connects to (R1-B          )
+  ODPhyConnect2            connects to (LV SWB B      )
+ ODPhyConnect3            connects to (--------------)
+ ODBus1                   connects to (MV-SWGR       )
+ ODBus2                   connects to (LV SWB B      )
+ ODBus3                   connects to (--------------)
+
+-- Component(MCC 1B        ) Id: 16    Type: BUS                      ------
+ ODSetElecConnect1[1  ]   connects to (M1B           )
+ ODSetElecConnect1[0  ]   connects to (C1-B          )
+ ODSetPhyConnect1[1  ]    connects to (BM1B          )
+ ODSetPhyConnect1[0  ]    connects to (C1-B          )
+ ODSetBusLoad[0  ]        connects to (M1B           )
+
+-- Component(LV SWB B      ) Id: 15    Type: BUS                      ------
+ ODSetElecConnect1[2  ]   connects to (Tie Breaker   )
+ ODSetElecConnect1[1  ]   connects to (C1-B          )
+ ODSetElecConnect1[0  ]   connects to (TX 1B         )
+ ODSetPhyConnect1[2  ]    connects to (Tie Breaker   )
+ ODSetPhyConnect1[1  ]    connects to (LVB 1B        )
+ ODSetPhyConnect1[0  ]    connects to (TX 1B         )
+
+-- Component(R1-A          ) Id: 14    Type: PROTECTION               ------
+  ODPhyConnect1            connects to (MV-SWGR       )
+ ODPhyConnect2            connects to (TX 1A         )
+
+-- Component(R-Util        ) Id: 13    Type: PROTECTION               ------
+  ODPhyConnect1            connects to (Utility       )
+  ODPhyConnect2            connects to (MV-SWGR       )
+
+-- Component(M1A           ) Id: 12    Type: INDUCTION MOTOR          ------
+  ODPhyConnect1            connects to (BM1A          )
+  ODBus1                   connects to (MCC 1A        )
+  ODSchedule               connects to (--------------)
+
+-- Component(BM1A          ) Id: 11    Type: PROTECTION               ------
+  ODPhyConnect1            connects to (MCC 1A        )
+  ODPhyConnect2            connects to (M1A           )
+
+-- Component(C1-A          ) Id: 10    Type: CABLE                    ------
+  ODPhyConnect1            connects to (LVB 1A        )
+  ODPhyConnect2            connects to (MCC 1A        )
+ ODPhyConnect3            connects to (--------------)
+ ODBus1                   connects to (LV SWB A      )
+ ODBus2                   connects to (MCC 1A        )
+ ODBus3                   connects to (--------------)
+
+-- Component(LVB 1A        ) Id: 9     Type: PROTECTION               ------
+  ODPhyConnect1            connects to (LV SWB A      )
+ ODPhyConnect2            connects to (C1-A          )
+
+-- Component(TX 1A         ) Id: 7     Type: 2 WINDING TRANSFORMER    ------
+  ODPhyConnect1            connects to (R1-A          )
+  ODPhyConnect2            connects to (LV SWB A      )
+ ODPhyConnect3            connects to (--------------)
+ ODBus1                   connects to (MV-SWGR       )
+ ODBus2                   connects to (LV SWB A      )
+ ODBus3                   connects to (--------------)
+
+-- Component(MCC 1A        ) Id: 5     Type: BUS                      ------
+ ODSetElecConnect1[1  ]   connects to (M1A           )
+ ODSetElecConnect1[0  ]   connects to (C1-A          )
+ ODSetPhyConnect1[1  ]    connects to (BM1A          )
+ ODSetPhyConnect1[0  ]    connects to (C1-A          )
+ ODSetBusLoad[0  ]        connects to (M1A           )
+
+-- Component(LV SWB A      ) Id: 3     Type: BUS                      ------
+ ODSetElecConnect1[2  ]   connects to (Tie Breaker   )
+ ODSetElecConnect1[1  ]   connects to (C1-A          )
+ ODSetElecConnect1[0  ]   connects to (TX 1A         )
+ ODSetPhyConnect1[2  ]    connects to (Tie Breaker   )
+ ODSetPhyConnect1[1  ]    connects to (LVB 1A        )
+ ODSetPhyConnect1[0  ]    connects to (TX 1A         )
+
+-- Component(MV-SWGR       ) Id: 2     Type: BUS                      ------
+ ODSetElecConnect1[2  ]   connects to (TX 1B         )
+ ODSetElecConnect1[1  ]   connects to (TX 1A         )
+ ODSetElecConnect1[0  ]   connects to (Utility       )
+ ODSetPhyConnect1[2  ]    connects to (R1-B          )
+ ODSetPhyConnect1[1  ]    connects to (R1-A          )
+ ODSetPhyConnect1[0  ]    connects to (R-Util        )
+ ODSetBusSource[0  ]      connects to (Utility       )
+
+-- Component(Utility       ) Id: 1     Type: UTILITY                  ------
+  ODPhyConnect1            connects to (R-Util        )
+
+-- Check next generated id for validity.
+ 
+-- Map protective devices to new libraries due to naming convention changes.
+
+#######################################################
+###
+### Report finished: Fri Dec 02 08:12:54 2016
+###
+### found 0 errors
+###
+#######################################################

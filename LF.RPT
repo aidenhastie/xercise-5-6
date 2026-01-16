@@ -1,0 +1,237 @@
+
+
+
+
+
+
+ 
+ 
+ 
+ Sep 13, 2008     22:19:05
+
+
+ ------------------------------------------------------------------------------
+ ALL INFORMATION PRESENTED IS FOR REVIEW, APPROVAL
+ INTERPRETATION AND APPLICATION BY A REGISTERED ENGINEER ONLY
+ SKM DISCLAIMS ANY RESPONSIBILITY AND LIABILITY RESULTING
+ FROM THE USE AND INTERPRETATION OF THIS SOFTWARE.
+ ------------------------------------------------------------------------------
+ SKM POWER*TOOLS FOR WINDOWS
+ LOAD FLOW AND VOLTAGE DROP ANALYSIS REPORT
+ COPYRIGHT SKM SYSTEMS ANALYSIS, INC. 1995-2008
+ ------------------------------------------------------------------------------
+
+
+
+Sep 13, 2008     22:19:05                                                     PAGE 2
+ 
+ 
+ 
+
+
+
+           *** SOLUTION COMMENTS ***
+           =========================
+
+      SOLUTION PARAMETERS
+
+      BRANCH VOLTAGE CRITERIA                   :  3.00 %
+      BUS VOLTAGE CRITERIA                      :  5.00 %
+
+      UTILITY IMPEDANCE                         : YES
+      TRANSFORMER PHASE SHIFT                   : NO 
+      LTC TRANSFORMER                           : NO 
+      CALCULATION NETHOD                        : Newton Method
+      SOLUTION METHOD                           : EXACT        
+      ALL PU VALUES ARE EXPRESSED ON A 100 MVA BASE
+      LOAD FLOW IS BASED ON CONNECTED LOADS.
+      LOAD ANALYSIS INCLUDES ALL LOADS.
+      <<PERCENT VOLTAGE DROPS ARE BASED ON NOMINAL DESIGN VOLTAGES>>
+
+
+
+        SWING GENERATORS
+ SOURCE NAME       VOLTAGE  ANGLE
+ ================================
+ Utility         1.000    0.00  
+
+
+                          PV GENERATORS
+ SOURCE NAME       VOLTAGE   kW     kVARMIN  kVARMAX  PARTICIPATION
+ ==================================================================
+
+
+
+ BUS VOLTAGE CONVERGENCY CRITERIA:   0.00001000  PU
+
+ LARGEST BUS VOLTAGE MISMATCH MCC 1B         -0.02199562  PU
+ LARGEST BUS VOLTAGE MISMATCH MCC 1B         -0.00000977  PU
+
+
+
+Sep 13, 2008     22:19:05                                                     PAGE 3
+ 
+ 
+ 
+
+
+
+
+ BALANCED VOLTAGE DROP AND LOAD FLOW ANALYSIS (SWING GENERATORS)
+ ***********************************************************************************
+ SOURCE          VOLTAGE  ANGLE        KW       KVAR      VD%  (UTILITY IMPEDANCE)
+
+ Utility         1.000    0.00      122.03     92.01     0.05     0.06202  +j   0.49614 
+
+
+
+Sep 13, 2008     22:19:05                                                     PAGE 4
+ 
+ 
+ 
+
+ BALANCED VOLTAGE DROP AND LOAD FLOW ANALYSIS (PV GENERATOR SCHEDULE REPORT)
+ ***********************************************************************************
+                          ---VOLTAGE---     -KVAR LIMITS-         ---ACTUAL----
+ PV SOURCE NAME           SCHED. ACTUAL     MIN       MAX         KW       KVAR
+
+
+
+
+
+Sep 13, 2008     22:19:05                                                     PAGE 5
+ 
+ 
+ 
+
+                 BALANCED VOLTAGE DROP AND LOAD FLOW ANALYSIS 
+ ************************************************************************************************
+ VOLTAGE EFFECT ON LOADS MODELED
+ VOLTAGE DROP CRITERIA: BRANCH =  3.00%   BUS =  5.00%
+
+
+ ==== BUS: LV SWB A       DESIGN VOLTS:      480 BUS VOLTS:      477 %VD:  0.63 
+ ======================== PU BUS VOLTAGE:  0.994 ANGLE:  -0.3  DEGREES
+
+  LOAD   TO: MCC 1A         C1-A           FEEDER AMPS:    91.4 VOLTAGE DROP:      2.  %VD:  0.44
+  PROJECTED POWER FLOW:     60.5  KW     45.3  KVAR     75.5  KVA     0.80  LAGGING
+  LOSSES THRU FEEDER:        0.3  KW      0.1  KVAR      0.3  KVA
+
+  LOAD   TO: LV SWB B       Tie Breaker    FEEDER AMPS:     0.5 VOLTAGE DROP:      0.  %VD:  0.00
+  PROJECTED POWER FLOW:      0.4  KW      0.2  KVAR      0.4  KVA     0.92  LAGGING
+  LOSSES THRU FEEDER:        0.0  KW      0.0  KVAR      0.0  KVA
+
+  LOAD FROM: MV-SWGR        TX 1A          TRANSF AMPS:    92.0 VOLTAGE DROP:      3.  %VD:  0.57
+  PROJECTED POWER FLOW:     60.9  KW     45.4  KVAR     76.0  KVA     0.80  LAGGING
+  LOSSES THRU TRANSF:        0.1  KW      0.6  KVAR      0.6  KVA
+  LTC Pri. Adj. Tap:      0.000%
+  LTC Sec. Adj. Tap:      0.000%
+
+
+ ==== BUS: LV SWB B       DESIGN VOLTS:      480 BUS VOLTS:      477 %VD:  0.63 
+ ======================== PU BUS VOLTAGE:  0.994 ANGLE:  -0.3  DEGREES
+
+  LOAD   TO: MCC 1B         C1-B           FEEDER AMPS:    92.5 VOLTAGE DROP:      8.  %VD:  1.58
+  PROJECTED POWER FLOW:     61.3  KW     45.6  KVAR     76.4  KVA     0.80  LAGGING
+  LOSSES THRU FEEDER:        1.1  KW      0.5  KVAR      1.2  KVA
+
+  LOAD FROM: LV SWB A       Tie Breaker    FEEDER AMPS:     0.5 VOLTAGE DROP:      0.  %VD:  0.00
+  PROJECTED POWER FLOW:      0.4  KW      0.2  KVAR      0.4  KVA     0.92  LEADING
+  LOSSES THRU FEEDER:        0.0  KW      0.0  KVAR      0.0  KVA
+
+  LOAD FROM: MV-SWGR        TX 1B          TRANSF AMPS:    92.0 VOLTAGE DROP:      3.  %VD:  0.57
+  PROJECTED POWER FLOW:     60.9  KW     45.4  KVAR     76.0  KVA     0.80  LAGGING
+  LOSSES THRU TRANSF:        0.1  KW      0.6  KVAR      0.6  KVA
+  LTC Pri. Adj. Tap:      0.000%
+  LTC Sec. Adj. Tap:      0.000%
+
+
+ ==== BUS: MCC 1A         DESIGN VOLTS:      480 BUS VOLTS:      475 %VD:  1.07 
+ ======================== PU BUS VOLTAGE:  0.989 ANGLE:  -0.3  DEGREES
+
+
+
+
+
+Sep 13, 2008     22:19:05                                                     PAGE 6
+ 
+ 
+ 
+
+                 BALANCED VOLTAGE DROP AND LOAD FLOW ANALYSIS 
+ ************************************************************************************************
+ VOLTAGE EFFECT ON LOADS MODELED
+ VOLTAGE DROP CRITERIA: BRANCH =  3.00%   BUS =  5.00%
+
+
+  LOAD FROM: LV SWB A       C1-A           FEEDER AMPS:    91.4 VOLTAGE DROP:      2.  %VD:  0.44
+  PROJECTED POWER FLOW:     60.2  KW     45.1  KVAR     75.2  KVA     0.80  LEADING
+  LOSSES THRU FEEDER:        0.3  KW      0.1  KVAR      0.3  KVA
+
+  BRANCH DIVERSITY LOAD:    60.2  KW     45.1  KVAR
+
+ ==== BUS: MCC 1B         DESIGN VOLTS:      480 BUS VOLTS:      469 %VD:  2.20 
+ ======================== PU BUS VOLTAGE:  0.978 ANGLE:  -0.1  DEGREES
+
+  LOAD FROM: LV SWB B       C1-B           FEEDER AMPS:    92.5 VOLTAGE DROP:      8.  %VD:  1.58
+  PROJECTED POWER FLOW:     60.2  KW     45.1  KVAR     75.2  KVA     0.80  LEADING
+  LOSSES THRU FEEDER:        1.1  KW      0.5  KVAR      1.2  KVA
+
+  BRANCH DIVERSITY LOAD:    60.2  KW     45.1  KVAR
+
+ ==== BUS: MV-SWGR        DESIGN VOLTS:     4160 BUS VOLTS:     4158 %VD:  0.05 
+ ======================== PU BUS VOLTAGE:  0.999 ANGLE:  -0.0  DEGREES
+              *** SWING GENERATOR:Utility          122.03  KW    92.01  KVAR
+
+  LOAD   TO: LV SWB A       TX 1A          TRANSF AMPS:    10.6 VOLTAGE DROP:     24.  %VD:  0.57
+  PROJECTED POWER FLOW:     61.0  KW     46.0  KVAR     76.4  KVA     0.80  LAGGING
+  LOSSES THRU TRANSF:        0.1  KW      0.6  KVAR      0.6  KVA
+  LTC Pri. Adj. Tap:      0.000%
+  LTC Sec. Adj. Tap:      0.000%
+
+  LOAD   TO: LV SWB B       TX 1B          TRANSF AMPS:    10.6 VOLTAGE DROP:     24.  %VD:  0.57
+  PROJECTED POWER FLOW:     61.0  KW     46.0  KVAR     76.4  KVA     0.80  LAGGING
+  LOSSES THRU TRANSF:        0.1  KW      0.6  KVAR      0.6  KVA
+  LTC Pri. Adj. Tap:      0.000%
+  LTC Sec. Adj. Tap:      0.000%
+
+ **** NO LOAD SPECIFIED ****
+
+
+
+
+Sep 13, 2008     22:19:05                                                     PAGE 7
+ 
+ 
+ 
+
+           BALANCED VOLTAGE DROP AND LOAD FLOW BUS DATA SUMMARY 
+ ***********************************************************************
+   BUS NAME      BASE VOLT PU VOLT      BUS NAME      BASE VOLT PU VOLT
+   LV SWB A           480.  0.9937      LV SWB B           480.  0.9937
+   MCC 1A             480.  0.9893      MCC 1B             480.  0.9780
+   MV-SWGR           4160.  0.9995
+
+
+
+Sep 13, 2008     22:19:05                                                     PAGE 8
+ 
+ 
+ 
+
+                  BALANCED VOLTAGE DROP AND LOAD FLOW BRANCH DATA SUMMARY
+ ***************************************************************************************
+ BRANCH NAME    FROM NAME      TO NAME        TYPE     VD%     AMPS      KVA  RATING%
+ TX 1A          MV-SWGR        LV SWB A       TX2     0.57    10.61    76.41    15.29
+ C1-A           LV SWB A       MCC 1A         FDR     0.44    91.43    75.54    53.78
+ TX 1B          MV-SWGR        LV SWB B       TX2     0.57    10.61    76.41    15.29
+ C1-B           LV SWB B       MCC 1B         FDR     1.58    92.49    76.41    54.41
+ Tie Breaker    LV SWB A       LV SWB B       FDR     0.00     0.54     0.45   UNKOWN
+
+
+ NOTE: FDR RATING% = % AMPS RATING BASED ON LIBRARY FLA OR BRANCH INPUT FLA
+       TX2 RATING% = % KVA RATING BASED ON TRANSFORMER FL KVA
+
+
+ *** T O T A L   S Y S T E M   L O S S E S *** 
+              2. KW        2. KVAR

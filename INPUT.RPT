@@ -1,0 +1,122 @@
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Sep 13, 2008     22:19:04                                              Page 1
+ ------------------------------------------------------------------------------
+  ALL INFORMATION PRESENTED IS FOR REVIEW, APPROVAL
+  INTERPRETATION AND APPLICATION BY A REGISTERED ENGINEER ONLY
+  SKM DISCLAIMS ANY RESPONSIBILITY AND LIABILITY RESULTING
+  FROM THE USE AND INTERPRETATION OF THIS SOFTWARE.
+  ------------------------------------------------------------------------------
+  SKM POWER*TOOLS FOR WINDOWS 
+  INPUT DATA REPORT 
+  COPYRIGHT SKM SYSTEMS ANALYSIS, INC. 1995-2008
+ ------------------------------------------------------------------------------
+  ALL PU VALUES ARE EXPRESSED ON A 100 MVA BASE.
+
+  Sep 13, 2008     22:19:04                                              Page 2
+ 
+ 
+ 
+
+                                           FEEDER  INPUT  DATA   
+ ===============================================================================================================
+ CABLE         FEEDER FROM     FEEDER TO       QTY  VOLTS   LENGTH            FEEDER 
+ NAME          NAME            NAME            /PH  L-L                   SIZE       TYPE 
+ ===============================================================================================================
+ C1-A          LV SWB A        MCC 1A           1    480  100.0  FEET     1/0     Copper
+               Duct Material:     Magnetic     Insulation Type:        PVC     Insulation Class:       THHN
+               +/-  Impedance: 0.1280 + J  0.0540  Ohms/1000 ft        5.56 + J    2.34  PU
+               Z0   Impedance: 0.4034 + J  0.1329  Ohms/1000 ft       17.51 + J    5.77  PU
+
+ C1-B          LV SWB B        MCC 1B           1    480  350.0  FEET     1/0     Copper
+               Duct Material:     Magnetic     Insulation Type:        PVC     Insulation Class:       THHN
+               +/-  Impedance: 0.1280 + J  0.0540  Ohms/1000 ft       19.44 + J    8.20  PU
+               Z0   Impedance: 0.4034 + J  0.1329  Ohms/1000 ft       61.28 + J   20.19  PU
+
+
+  Sep 13, 2008     22:19:04                                              Page 3
+ 
+ 
+ 
+
+                             EQUIVALENT  PI  DATA        
+ =============================================================================================
+  PI NAME       FROM NAME      TO  NAME       VOLTS    
+ =============================================================================================
+ Tie Breaker     LV SWB A       LV SWB B       480.00
+                 Pos. Seq.  Z:  0.00010+J 0.00010 PU ;   Zero Seq.  Z:  0.00010+J 0.00010 PU   
+                 From Shunt Y:  0.00000+J 0.00000 PU ;   To Shunt   Y:  0.00000+J 0.00000 PU 
+
+
+  Sep 13, 2008     22:19:04                                              Page 4
+ 
+ 
+ 
+
+                            TRANSFORMER  INPUT  DATA
+ =============================================================================================
+ TRANSFORMER    PRIMARY RECORD      VOLTS   * SECONDARY RECORD    VOLTS   FULL-LOAD    NOMINAL
+ NAME           NO NAME             L-L       NO NAME             L-L     KVA          KVA   
+ =============================================================================================
+ TX 1A          MV-SWGR        D  4160.00   LV SWB A       YG    480.00  500.00       500.00
+                Pos. Seq. Z%:    1.000 + J   4.90    (Zpu   2.00 + j   9.80 )    Shell Type
+                Zero Seq. Z%:    1.000 + J   4.90    (Sec   2.00 + j   9.80 Pri  Open)
+                Taps  Pri. 0.000 %  Sec. 0.000 %  Phase Shift (Pri. Leading Sec.):  30.00 Deg.
+
+ TX 1B          MV-SWGR        D  4160.00   LV SWB B       YG    480.00  500.00       500.00
+                Pos. Seq. Z%:    1.000 + J   4.90    (Zpu   2.00 + j   9.80 )    Shell Type
+                Zero Seq. Z%:    1.000 + J   4.90    (Sec   2.00 + j   9.80 Pri  Open)
+                Taps  Pri. 0.000 %  Sec. 0.000 %  Phase Shift (Pri. Leading Sec.):  30.00 Deg.
+
+
+  Sep 13, 2008     22:19:04                                              Page 5
+ 
+ 
+ 
+
+                             GENERATION  DATA
+ ------------------------------------------------------------------------------
+ BUS NAME       GENERATION                VOLT    SIZE   InitKW  MaxKVAR   TYPE
+ ------------------------------------------------------------------------------
+ MV-SWGR        Utility                1 pu                                  SB 
+                Three Phase   Contribution:  200.00 MVA  X/R :    8.00
+                Line to Earth Contribution: 0.00000 MVA  X/R :    8.00
+                Pos  sequence impedance (100 MVA base) 0.0620 + J  0.4961 PU 
+                Zero sequence impedance (100 MVA base) Infinite
+
+
+  Sep 13, 2008     22:19:04                                              Page 6
+ 
+ 
+ 
+
+
+                                MOTOR  LOAD  DATA
+ ------------------------------------------------------------------------------
+ BUS  NAME         LOAD NAME       VOLT    SIZE     #    TYPE  EFF      PF  
+ ------------------------------------------------------------------------------
+ MCC 1A            M1A               480     75.0*  1 HP  KVA 0.93  0.80 LAG
+ MCC 1B            M1B               480     75.0*  1 HP  KVA 0.93  0.80 LAG
